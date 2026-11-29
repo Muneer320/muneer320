@@ -9,7 +9,9 @@
     "Ascent-2026",
     "yugaantar-26",
     "visionplayground",
-    "amritkang165"
+    "amritkang165",
+    "CherryPick-Student-Projects",
+    "annam-iitrpr"
   ],
   "exclude_repositories": [
     "thewildofficial/MammothBox",
@@ -93,6 +95,136 @@
       "repository": "rayss868/WaGramDeskLite",
       "label": "WaGram Desk Lite",
       "summary": "Fixed Windows tray text and icons, startup account selection and external-link handling."
+    },
+    {
+      "repository": "csernazs/pytest-httpserver",
+      "label": "pytest-httpserver",
+      "summary": "Reduced temporary allocations when counting matching requests, corrected JSON response header types and added the release note."
+    },
+    {
+      "repository": "jedib0t/go-pretty",
+      "label": "go-pretty",
+      "summary": ""
+    },
+    {
+      "repository": "tailscale/hujson",
+      "label": "Tailscale · HuJSON",
+      "summary": ""
+    },
+    {
+      "repository": "gookit/filter",
+      "label": "Gookit · filter",
+      "summary": "Preserved URL fragments through filter dispatch."
+    },
+    {
+      "repository": "gookit/config",
+      "label": "Gookit · config",
+      "summary": "Preserved configuration files when export encoding fails."
+    },
+    {
+      "repository": "gookit/validate",
+      "label": "Gookit · validate",
+      "summary": "Accepted either JPEG extension alias in image-validation rules."
+    },
+    {
+      "repository": "gookit/goutil",
+      "label": "Gookit · goutil",
+      "summary": "Closed library-owned files after string reads and MIME detection."
+    },
+    {
+      "repository": "gookit/color",
+      "label": "Gookit · color",
+      "summary": "Restored outer text styles after nested color resets."
+    },
+    {
+      "repository": "gabriel-vasile/mimetype",
+      "label": "mimetype",
+      "summary": ""
+    },
+    {
+      "repository": "chardet/chardet",
+      "label": "chardet",
+      "summary": ""
+    },
+    {
+      "repository": "go-co-op/gocron",
+      "label": "gocron",
+      "summary": ""
+    },
+    {
+      "repository": "alecthomas/kong",
+      "label": "Kong",
+      "summary": "Avoided repeated string copies when splitting escaped flag values."
+    },
+    {
+      "repository": "dgilland/pydash",
+      "label": "Pydash",
+      "summary": "Preserved finite means and slopes when intermediate large-number conversions overflow."
+    },
+    {
+      "repository": "alecthomas/chroma",
+      "label": "Chroma",
+      "summary": "Lexer and format-detection fixes for Python, TOML, CMake, Terraform/HCL, GDScript, LLVM, C23 and Rust; NDJSON recognition and fixture recording."
+    },
+    {
+      "repository": "pallets-eco/flask-caching",
+      "label": "Flask-Caching",
+      "summary": ""
+    },
+    {
+      "repository": "python-semver/python-semver",
+      "label": "python-semver",
+      "summary": "Updated contributor testing instructions for supported Python environments."
+    },
+    {
+      "repository": "pytest-dev/pytest-order",
+      "label": "pytest-order",
+      "summary": ""
+    },
+    {
+      "repository": "mattn/go-shellwords",
+      "label": "go-shellwords",
+      "summary": ""
+    },
+    {
+      "repository": "google/go-github",
+      "label": "Google · go-github",
+      "summary": ""
+    },
+    {
+      "repository": "facelessuser/pymdown-extensions",
+      "label": "PyMdown Extensions",
+      "summary": ""
+    },
+    {
+      "repository": "google/benchmark",
+      "label": "Google · Benchmark",
+      "summary": ""
+    },
+    {
+      "repository": "tinylibs/tinybench",
+      "label": "Tinybench",
+      "summary": "Handled process polyfills that provide hrtime without the Node.js version field."
+    },
+    {
+      "repository": "Women-Devs-SG/bibsnbub",
+      "label": "bibsnbub",
+      "summary": "Fixed search-input caret behavior on the first character."
+    },
+    {
+      "repository": "aavvvacado/Hand-sign-Cricket",
+      "label": "Hand-sign Cricket",
+      "summary": "Added configurable bot difficulty and opponent-pattern learning."
+    },
+    {
+      "repository": "surajkareppagol/sort-image",
+      "label": "sort-image",
+      "summary": "Added sorting algorithms and visualizer improvements."
+    },
+    {
+      "repository": "datavorous/datavorous",
+      "label": "Datavorous",
+      "summary": "Improved tracker usability and readability, with bug fixes."
     }
   ],
   "highlights": [
@@ -101,39 +233,68 @@
       "repositories": [
         "microsoft/kiota-python"
       ],
-      "summary": "Serialization fixes across durations, enum wire values, zero-valued members, media types, form field names and DST-aware datetimes."
-    },
-    {
-      "label": "NVIDIA · CUDA Pathfinder",
-      "report": "NVIDIA/cuda-python",
-      "summary": "Reproduced incorrect header and utility lookups through symlink-parent paths. Maintainers addressed the report in their resolved-path fix."
-    },
-    {
-      "label": "Google · Brotli and PyGlove",
-      "repositories": [
-        "google/brotli",
-        "google/pyglove"
+      "merged_only": true,
+      "featured_prs": [
+        872,
+        920,
+        922
       ],
-      "summary": "Proposed fixes for Unicode filenames in the Windows Brotli CLI and shared in-memory records across PathLike and string paths in PyGlove."
+      "summary": "Fixed SDK serialization and request handling, including durations, enum values, media types, form fields and DST-aware datetimes."
+    },
+    {
+      "label": "Chroma · syntax highlighting",
+      "repositories": [
+        "alecthomas/chroma"
+      ],
+      "merged_only": true,
+      "featured_prs": [
+        1537,
+        1541,
+        1557
+      ],
+      "summary": "Improved lexer correctness across Python, TOML, CMake, Terraform/HCL, C23, Rust and other languages; added NDJSON recognition."
+    },
+    {
+      "label": "Apache DataFusion",
+      "repositories": [
+        "apache/datafusion"
+      ],
+      "merged_only": true,
+      "featured_prs": [
+        27151
+      ],
+      "summary": "Fixed Hive partition discovery so filenames containing an equals sign are not mistaken for partition directories."
     },
     {
       "label": "Python Packaging · virtualenv",
       "repositories": [
         "pypa/virtualenv"
       ],
-      "summary": "Fixed subprocess environment propagation so environment discovery and execution respect the caller's supplied environment."
+      "merged_only": true,
+      "featured_prs": [
+        3542
+      ],
+      "summary": "Made environment discovery and subprocess execution consistently respect the environment supplied by the caller."
     },
     {
       "label": "OpenSSF · Scorecard",
       "repositories": [
         "ossf/scorecard"
       ],
-      "summary": "Updated the MCP catalog to read experimental checks from their definitions, keeping check metadata tied to the actual implementation."
+      "merged_only": true,
+      "featured_prs": [
+        5421
+      ],
+      "summary": "Included experimental checks in the MCP catalog by reading their metadata from the check definitions."
     },
     {
       "label": "SQLFluff",
       "repositories": [
         "sqlfluff/sqlfluff"
+      ],
+      "merged_only": true,
+      "featured_prs": [
+        9028
       ],
       "summary": "Added PostgreSQL CHECKPOINT parsing with regression coverage for supported statement forms."
     }

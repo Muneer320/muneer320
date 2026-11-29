@@ -88,5 +88,22 @@ class OssTests(unittest.TestCase):
                 with self.assertRaises(RuntimeError): oss.main()
             self.assertEqual(readme.read_text(), original)
 
+    def test_merged_examples_keep_complete_totals_and_separate_reports(self):
+        self.config['highlights'] = [{'label': 'SDK', 'repositories': ['upstream/sdk'],
+            'summary': 'SDK fixes.', 'featured_prs': [2], 'merged_only': True}]
+        rows = [pr(), pr(number=2, url='https://github.com/upstream/sdk/pull/2'),
+                pr(state='OPEN', number=3, url='https://github.com/upstream/sdk/pull/3')]
+        report = {'repository': 'vendor/runtime', 'number': 9, 'fix_pr': 10,
+            'issue_url': 'https://github.com/vendor/runtime/issues/9',
+            'fix_url': 'https://github.com/vendor/runtime/pull/10', 'fix_merged': True}
+        block = oss.build_block(rows, self.config, '30 Nov 2026', [report])
+        card = block.split('### [SDK]')[1].split('</td>')[0]
+        self.assertIn('2 merged PRs', card)
+        self.assertIn('Merged #2', card)
+        self.assertNotIn('Merged #1', card)
+        self.assertNotIn('Open #3', card)
+        self.assertIn('[#1]', block)  # Still present in the full merged record.
+        self.assertIn('My report #9', block)  # Reports remain visible outside cards.
+
 
 if __name__ == "__main__": unittest.main()

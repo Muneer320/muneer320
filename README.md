@@ -247,13 +247,13 @@ I work on the edges that are easy to miss: serialization, filesystem paths, subp
 
 <table align="center">
 <tr>
-<td align="center" width="33%"><h3>22</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
-<td align="center" width="33%"><h3>7</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
-<td align="center" width="33%"><h3>9</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Open OSS PRs</b></sub></td>
+<td align="center" width="33%"><h3>51</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
+<td align="center" width="33%"><h3>22</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
+<td align="center" width="33%"><h3>21</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Open OSS PRs</b></sub></td>
 </tr>
 </table>
 
-<p align="center"><sub>Selected external projects · Updated 29 Nov 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover authored PRs only. Bug reports are credited separately.</sub></p>
+<p align="center"><sub>Selected external projects · All-time contributions · Updated 30 Nov 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover authored PRs only. Bug reports are credited separately.</sub></p>
 
 <table>
 <tr>
@@ -263,33 +263,33 @@ I work on the edges that are easy to miss: serialization, filesystem paths, subp
 
 <sub><b>8 merged PRs</b></sub>
 
-Serialization fixes across durations, enum wire values, zero-valued members, media types, form field names and DST-aware datetimes.
+Fixed SDK serialization and request handling, including durations, enum values, media types, form fields and DST-aware datetimes.
 
-[Merged #870](https://github.com/microsoft/kiota-python/pull/870) · [Merged #872](https://github.com/microsoft/kiota-python/pull/872) · [Merged #875](https://github.com/microsoft/kiota-python/pull/875) · [Merged #889](https://github.com/microsoft/kiota-python/pull/889) · [Merged #893](https://github.com/microsoft/kiota-python/pull/893) · [Merged #895](https://github.com/microsoft/kiota-python/pull/895) · [Merged #920](https://github.com/microsoft/kiota-python/pull/920) · [Merged #922](https://github.com/microsoft/kiota-python/pull/922)
+[Merged #872](https://github.com/microsoft/kiota-python/pull/872) · [Merged #920](https://github.com/microsoft/kiota-python/pull/920) · [Merged #922](https://github.com/microsoft/kiota-python/pull/922)
 
 </td>
 <td width="50%" valign="top">
 
-### [NVIDIA · CUDA Pathfinder](https://github.com/NVIDIA/cuda-python)
+### [Chroma · syntax highlighting](https://github.com/alecthomas/chroma)
 
-<sub><b>Bug report · Upstream fix merged</b></sub>
+<sub><b>12 merged PRs</b></sub>
 
-Reproduced incorrect header and utility lookups through symlink-parent paths. Maintainers addressed the report in their resolved-path fix.
+Improved lexer correctness across Python, TOML, CMake, Terraform/HCL, C23, Rust and other languages; added NDJSON recognition.
 
-[My report #3413](https://github.com/NVIDIA/cuda-python/issues/3413) · [Maintainer fix #3418](https://github.com/NVIDIA/cuda-python/pull/3418)
+[Merged #1537](https://github.com/alecthomas/chroma/pull/1537) · [Merged #1541](https://github.com/alecthomas/chroma/pull/1541) · [Merged #1557](https://github.com/alecthomas/chroma/pull/1557)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [Google · Brotli and PyGlove](https://github.com/google/brotli)
+### [Apache DataFusion](https://github.com/apache/datafusion)
 
-<sub><b>2 open PRs</b></sub>
+<sub><b>1 merged PR</b></sub>
 
-Proposed fixes for Unicode filenames in the Windows Brotli CLI and shared in-memory records across PathLike and string paths in PyGlove.
+Fixed Hive partition discovery so filenames containing an equals sign are not mistaken for partition directories.
 
-[Open #1617](https://github.com/google/brotli/pull/1617) · [Open #447](https://github.com/google/pyglove/pull/447)
+[Merged #27151](https://github.com/apache/datafusion/pull/27151)
 
 </td>
 <td width="50%" valign="top">
@@ -298,7 +298,7 @@ Proposed fixes for Unicode filenames in the Windows Brotli CLI and shared in-mem
 
 <sub><b>1 merged PR</b></sub>
 
-Fixed subprocess environment propagation so environment discovery and execution respect the caller&#x27;s supplied environment.
+Made environment discovery and subprocess execution consistently respect the environment supplied by the caller.
 
 [Merged #3542](https://github.com/pypa/virtualenv/pull/3542)
 
@@ -311,7 +311,7 @@ Fixed subprocess environment propagation so environment discovery and execution 
 
 <sub><b>1 merged PR</b></sub>
 
-Updated the MCP catalog to read experimental checks from their definitions, keeping check metadata tied to the actual implementation.
+Included experimental checks in the MCP catalog by reading their metadata from the check definitions.
 
 [Merged #5421](https://github.com/ossf/scorecard/pull/5421)
 
@@ -330,6 +330,8 @@ Added PostgreSQL CHECKPOINT parsing with regression coverage for supported state
 </tr>
 </table>
 
+**Bug report · NVIDIA/cuda-python:** [My report #3413](https://github.com/NVIDIA/cuda-python/issues/3413) · [maintainer fix merged #3418](https://github.com/NVIDIA/cuda-python/pull/3418). Credited separately from authored PRs.
+
 <details>
 <summary><b>All selected merged contributions</b></summary>
 
@@ -342,11 +344,26 @@ Added PostgreSQL CHECKPOINT parsing with regression coverage for supported state
 | **[OpenSSF Scorecard](https://github.com/ossf/scorecard)** | **1 merged PR.** Included experimental checks from their definitions in the MCP catalog. | [#5421](https://github.com/ossf/scorecard/pull/5421) |
 | **[virtualenv](https://github.com/pypa/virtualenv)** | **1 merged PR.** Passed the caller&#x27;s environment consistently to subprocesses instead of falling back to the host environment. | [#3542](https://github.com/pypa/virtualenv/pull/3542) |
 | **[WaGram Desk Lite](https://github.com/rayss868/WaGramDeskLite)** | **4 merged PRs.** Fixed Windows tray text and icons, startup account selection and external-link handling. | [#12](https://github.com/rayss868/WaGramDeskLite/pull/12) · [#13](https://github.com/rayss868/WaGramDeskLite/pull/13) · [#14](https://github.com/rayss868/WaGramDeskLite/pull/14) · [#15](https://github.com/rayss868/WaGramDeskLite/pull/15) |
+| **[pytest-httpserver](https://github.com/csernazs/pytest-httpserver)** | **3 merged PRs.** Reduced temporary allocations when counting matching requests, corrected JSON response header types and added the release note. | [#550](https://github.com/csernazs/pytest-httpserver/pull/550) · [#554](https://github.com/csernazs/pytest-httpserver/pull/554) · [#555](https://github.com/csernazs/pytest-httpserver/pull/555) |
+| **[Gookit · filter](https://github.com/gookit/filter)** | **1 merged PR.** Preserved URL fragments through filter dispatch. | [#97](https://github.com/gookit/filter/pull/97) |
+| **[Gookit · config](https://github.com/gookit/config)** | **1 merged PR.** Preserved configuration files when export encoding fails. | [#239](https://github.com/gookit/config/pull/239) |
+| **[Gookit · validate](https://github.com/gookit/validate)** | **1 merged PR.** Accepted either JPEG extension alias in image-validation rules. | [#364](https://github.com/gookit/validate/pull/364) |
+| **[Gookit · goutil](https://github.com/gookit/goutil)** | **1 merged PR.** Closed library-owned files after string reads and MIME detection. | [#330](https://github.com/gookit/goutil/pull/330) |
+| **[Gookit · color](https://github.com/gookit/color)** | **1 merged PR.** Restored outer text styles after nested color resets. | [#138](https://github.com/gookit/color/pull/138) |
+| **[Kong](https://github.com/alecthomas/kong)** | **1 merged PR.** Avoided repeated string copies when splitting escaped flag values. | [#691](https://github.com/alecthomas/kong/pull/691) |
+| **[Pydash](https://github.com/dgilland/pydash)** | **2 merged PRs.** Preserved finite means and slopes when intermediate large-number conversions overflow. | [#502](https://github.com/dgilland/pydash/pull/502) · [#506](https://github.com/dgilland/pydash/pull/506) |
+| **[Chroma](https://github.com/alecthomas/chroma)** | **12 merged PRs.** Lexer and format-detection fixes for Python, TOML, CMake, Terraform/HCL, GDScript, LLVM, C23 and Rust; NDJSON recognition and fixture recording. | [#1537](https://github.com/alecthomas/chroma/pull/1537) · [#1538](https://github.com/alecthomas/chroma/pull/1538) · [#1539](https://github.com/alecthomas/chroma/pull/1539) · [#1541](https://github.com/alecthomas/chroma/pull/1541) · [#1542](https://github.com/alecthomas/chroma/pull/1542) · [#1544](https://github.com/alecthomas/chroma/pull/1544) · [#1546](https://github.com/alecthomas/chroma/pull/1546) · [#1548](https://github.com/alecthomas/chroma/pull/1548) · [#1550](https://github.com/alecthomas/chroma/pull/1550) · [#1552](https://github.com/alecthomas/chroma/pull/1552) · [#1556](https://github.com/alecthomas/chroma/pull/1556) · [#1557](https://github.com/alecthomas/chroma/pull/1557) |
+| **[python-semver](https://github.com/python-semver/python-semver)** | **1 merged PR.** Updated contributor testing instructions for supported Python environments. | [#525](https://github.com/python-semver/python-semver/pull/525) |
+| **[Tinybench](https://github.com/tinylibs/tinybench)** | **1 merged PR.** Handled process polyfills that provide hrtime without the Node.js version field. | [#752](https://github.com/tinylibs/tinybench/pull/752) |
+| **[bibsnbub](https://github.com/Women-Devs-SG/bibsnbub)** | **1 merged PR.** Fixed search-input caret behavior on the first character. | [#18](https://github.com/Women-Devs-SG/bibsnbub/pull/18) |
+| **[Hand-sign Cricket](https://github.com/aavvvacado/Hand-sign-Cricket)** | **1 merged PR.** Added configurable bot difficulty and opponent-pattern learning. | [#8](https://github.com/aavvvacado/Hand-sign-Cricket/pull/8) |
+| **[sort-image](https://github.com/surajkareppagol/sort-image)** | **1 merged PR.** Added sorting algorithms and visualizer improvements. | [#1](https://github.com/surajkareppagol/sort-image/pull/1) |
+| **[Datavorous](https://github.com/datavorous/datavorous)** | **1 merged PR.** Improved tracker usability and readability, with bug fixes. | [#1](https://github.com/datavorous/datavorous/pull/1) |
 
 </details>
 
 <details>
-<summary><b>In review · 9 open PRs across 7 projects</b></summary>
+<summary><b>In review · 21 open PRs across 18 projects</b></summary>
 
 | Project | Pull requests |
 |---|---|
@@ -357,6 +374,17 @@ Added PostgreSQL CHECKPOINT parsing with regression coverage for supported state
 | [AWS · Secrets Manager caching](https://github.com/aws/aws-secretsmanager-caching-python) | [#83: Fix secret injection argument placement for plain and static functions](https://github.com/aws/aws-secretsmanager-caching-python/pull/83) |
 | [Maturin](https://github.com/PyO3/maturin) | [#3356: fix: select host Python when cross-compiling](https://github.com/PyO3/maturin/pull/3356) |
 | [pgcli](https://github.com/dbcli/pgcli) | [#1661: Highlight function definitions from sf commands](https://github.com/dbcli/pgcli/pull/1661) |
+| [go-pretty](https://github.com/jedib0t/go-pretty) | [#478: Preserve escape sequences when changing text case](https://github.com/jedib0t/go-pretty/pull/478) |
+| [Tailscale · HuJSON](https://github.com/tailscale/hujson) | [#62: Allow JSON Patch replacement of the document root](https://github.com/tailscale/hujson/pull/62) |
+| [mimetype](https://github.com/gabriel-vasile/mimetype) | [#869: Detect big-endian binary CPIO archives](https://github.com/gabriel-vasile/mimetype/pull/869) |
+| [chardet](https://github.com/chardet/chardet) | [#462: Bound bytearray input copies by max\_bytes](https://github.com/chardet/chardet/pull/462) |
+| [gocron](https://github.com/go-co-op/gocron) | [#1020: fix(job): honor skip policy for nonexistent calendar dates](https://github.com/go-co-op/gocron/pull/1020) |
+| [Flask-Caching](https://github.com/pallets-eco/flask-caching) | [#713: Preserve keyword arguments through cache decorators](https://github.com/pallets-eco/flask-caching/pull/713) |
+| [pytest-order](https://github.com/pytest-dev/pytest-order) | [#281: Resolve relative class markers for nested classes](https://github.com/pytest-dev/pytest-order/pull/281) |
+| [go-shellwords](https://github.com/mattn/go-shellwords) | [#90: docs: Fix GitHub Actions badge link](https://github.com/mattn/go-shellwords/pull/90) |
+| [Google · go-github](https://github.com/google/go-github) | [#4735: fix: Preserve empty runner-group workflow lists](https://github.com/google/go-github/pull/4735) |
+| [PyMdown Extensions](https://github.com/facelessuser/pymdown-extensions) | [#3074: Preserve quoted attributes in code and math fences](https://github.com/facelessuser/pymdown-extensions/pull/3074)<br>[#3077: Preserve HTML entities in converted URL attributes](https://github.com/facelessuser/pymdown-extensions/pull/3077) |
+| [Google · Benchmark](https://github.com/google/benchmark) | [#2404: Fix JSON numeric output under non-classic locales](https://github.com/google/benchmark/pull/2404) |
 
 </details>
 

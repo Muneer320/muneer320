@@ -8,7 +8,7 @@ import re
 import sys
 import urllib.request
 from collections import defaultdict
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
 
@@ -136,7 +136,7 @@ def build_block(rows: list[dict], config: dict, stamp: str, reports: list[dict] 
     for count, label in [(merged_count, "Merged OSS PRs"), (len(merged), "Projects with merged work"), (open_count, "Open OSS PRs")]:
         lines.append(f'<td align="center" width="33%"><h3>{count}</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>{label}</b></sub></td>')
     lines += ['</tr>', '</table>', '',
-              f'<p align="center"><sub>Selected external projects · Updated {stamp} · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover authored PRs only. Bug reports are credited separately.</sub></p>', '', '<table>']
+              f'<p align="center"><sub>Selected external projects · All-time contributions · Updated {stamp} · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover authored PRs only. Bug reports are credited separately.</sub></p>', '', '<table>']
     cards = []
     for highlight in config.get("highlights", []):
         if "report" in highlight:
@@ -150,12 +150,18 @@ def build_block(rows: list[dict], config: dict, stamp: str, reports: list[dict] 
             continue
         keys = {name.lower() for name in highlight["repositories"]}
         prs = [p for p in rows if p["repository"]["nameWithOwner"].lower() in keys]
+        if highlight.get("merged_only"):
+            prs = [p for p in prs if p["state"] == "MERGED"]
         if not prs:
             continue
         accepted = sum(p["state"] == "MERGED" for p in prs)
         pending = len(prs) - accepted
         status = " · ".join(f"{n} {label}" for n, label in [(accepted, "merged"), (pending, "open")] if n) + " PR" + ("s" if len(prs) != 1 else "")
-        links = " · ".join(f"[{'Merged' if p['state']=='MERGED' else 'Draft' if p['isDraft'] else 'Open'} #{p['number']}]({p['url']})" for p in sorted(prs, key=lambda p: (p['repository']['nameWithOwner'].lower(), p['number'])))
+        featured = highlight.get("featured_prs")
+        examples = [p for p in prs if featured is None or p["number"] in featured]
+        if not examples:
+            continue
+        links = " · ".join(f"[{'Merged' if p['state']=='MERGED' else 'Draft' if p['isDraft'] else 'Open'} #{p['number']}]({p['url']})" for p in sorted(examples, key=lambda p: (p['repository']['nameWithOwner'].lower(), p['number'])))
         cards.append(f"### [{md(highlight['label'])}](https://github.com/{highlight['repositories'][0]})\n\n"
                      f"<sub><b>{status}</b></sub>\n\n{md(highlight['summary'])}\n\n{links}")
     for index, card in enumerate(cards):
@@ -166,7 +172,14 @@ def build_block(rows: list[dict], config: dict, stamp: str, reports: list[dict] 
             if index % 2 == 0:
                 lines.append('<td width="50%"></td>')
             lines.append('</tr>')
-    lines += ['</table>', '', '<details>', '<summary><b>All selected merged contributions</b></summary>', '', '| Project | Contribution | Merged PRs |', '|---|---|---|']
+    lines += ['</table>', '']
+    featured_reports = {h.get("report", "").lower() for h in config.get("highlights", [])}
+    for report in reports:
+        if report["repository"].lower() in featured_reports:
+            continue
+        status = "maintainer fix merged" if report["fix_merged"] else "maintainer fix " + report.get("fix_state", "not merged")
+        lines += [f"**Bug report · {md(report['repository'])}:** [My report #{report['number']}]({report['issue_url']}) · [{status} #{report['fix_pr']}]({report['fix_url']}). Credited separately from authored PRs.", '']
+    lines += ['<details>', '<summary><b>All selected merged contributions</b></summary>', '', '| Project | Contribution | Merged PRs |', '|---|---|---|']
     for project in config["projects"]:
         key = project["repository"].lower(); prs = sorted(merged[key], key=lambda p: p["number"])
         if not prs:
@@ -201,7 +214,7 @@ def main() -> None:
     replace_block(original, START + "\n" + END)  # Validate boundaries before API work.
     rows, unreviewed = select_prs(fetch_prs(config["user"], config["exclude_owners"]), config)
     reports = fetch_reports(config)  # Finish every API read before changing README.
-    block = build_block(rows, config, datetime.now(timezone.utc).strftime("%d %b %Y"), reports)
+    block = build_block(rows, config, datetime.now(timezone(timedelta(hours=5, minutes=30))).strftime("%d %b %Y"), reports)
     updated = replace_block(original, block)
     if updated != original:
         path.write_text(updated, encoding="utf-8")
