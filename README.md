@@ -362,32 +362,6 @@ Added PostgreSQL CHECKPOINT parsing with regression coverage for supported state
 
 </details>
 
-<details>
-<summary><b>In review · 21 open PRs across 18 projects</b></summary>
-
-| Project | Pull requests |
-|---|---|
-| [Google · Brotli](https://github.com/google/brotli) | [#1617: Fix Windows CLI Unicode filenames](https://github.com/google/brotli/pull/1617) |
-| [Google · PyGlove](https://github.com/google/pyglove) | [#447: Share in-memory sequence records across PathLike and string paths](https://github.com/google/pyglove/pull/447) |
-| [Meta · Submitit](https://github.com/facebookincubator/submitit) | [#1843: Expose original failed-job exceptions as causes](https://github.com/facebookincubator/submitit/pull/1843)<br>[#1845: Fix completed-result awaitable typing](https://github.com/facebookincubator/submitit/pull/1845)<br>[#1848: Honor polling intervals for single-task async completion](https://github.com/facebookincubator/submitit/pull/1848) |
-| [AWS · Botocore](https://github.com/boto/botocore) | [#3870: Count readinto buffer capacity and checksum slices in bytes](https://github.com/boto/botocore/pull/3870) |
-| [AWS · Secrets Manager caching](https://github.com/aws/aws-secretsmanager-caching-python) | [#83: Fix secret injection argument placement for plain and static functions](https://github.com/aws/aws-secretsmanager-caching-python/pull/83) |
-| [Maturin](https://github.com/PyO3/maturin) | [#3356: fix: select host Python when cross-compiling](https://github.com/PyO3/maturin/pull/3356) |
-| [pgcli](https://github.com/dbcli/pgcli) | [#1661: Highlight function definitions from sf commands](https://github.com/dbcli/pgcli/pull/1661) |
-| [go-pretty](https://github.com/jedib0t/go-pretty) | [#478: Preserve escape sequences when changing text case](https://github.com/jedib0t/go-pretty/pull/478) |
-| [Tailscale · HuJSON](https://github.com/tailscale/hujson) | [#62: Allow JSON Patch replacement of the document root](https://github.com/tailscale/hujson/pull/62) |
-| [mimetype](https://github.com/gabriel-vasile/mimetype) | [#869: Detect big-endian binary CPIO archives](https://github.com/gabriel-vasile/mimetype/pull/869) |
-| [chardet](https://github.com/chardet/chardet) | [#462: Bound bytearray input copies by max\_bytes](https://github.com/chardet/chardet/pull/462) |
-| [gocron](https://github.com/go-co-op/gocron) | [#1020: fix(job): honor skip policy for nonexistent calendar dates](https://github.com/go-co-op/gocron/pull/1020) |
-| [Flask-Caching](https://github.com/pallets-eco/flask-caching) | [#713: Preserve keyword arguments through cache decorators](https://github.com/pallets-eco/flask-caching/pull/713) |
-| [pytest-order](https://github.com/pytest-dev/pytest-order) | [#281: Resolve relative class markers for nested classes](https://github.com/pytest-dev/pytest-order/pull/281) |
-| [go-shellwords](https://github.com/mattn/go-shellwords) | [#90: docs: Fix GitHub Actions badge link](https://github.com/mattn/go-shellwords/pull/90) |
-| [Google · go-github](https://github.com/google/go-github) | [#4735: fix: Preserve empty runner-group workflow lists](https://github.com/google/go-github/pull/4735) |
-| [PyMdown Extensions](https://github.com/facelessuser/pymdown-extensions) | [#3074: Preserve quoted attributes in code and math fences](https://github.com/facelessuser/pymdown-extensions/pull/3074)<br>[#3077: Preserve HTML entities in converted URL attributes](https://github.com/facelessuser/pymdown-extensions/pull/3077) |
-| [Google · Benchmark](https://github.com/google/benchmark) | [#2404: Fix JSON numeric output under non-classic locales](https://github.com/google/benchmark/pull/2404) |
-
-</details>
-
 <!--OSS:END-->
 
 ### Community badges

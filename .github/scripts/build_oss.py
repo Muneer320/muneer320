@@ -188,13 +188,6 @@ def build_block(rows: list[dict], config: dict, stamp: str, reports: list[dict] 
         summary = project["summary"] or "; ".join(p["title"] for p in prs[-3:])
         count_label = f"{len(prs)} merged PR" + ("s" if len(prs) != 1 else "")
         lines.append(f"| **[{md(project['label'])}](https://github.com/{project['repository']})** | **{count_label}.** {md(summary)} | {links} |")
-    lines += ['', '</details>', '', '<details>', f'<summary><b>In review · {open_count} open PRs across {len(opened)} projects</b></summary>', '', '| Project | Pull requests |', '|---|---|']
-    for project in config["projects"]:
-        prs = sorted(opened[project["repository"].lower()], key=lambda p: p["number"])
-        if not prs:
-            continue
-        links = '<br>'.join(f"[#{p['number']}: {md(p['title'])}{' (draft)' if p['isDraft'] else ''}]({p['url']})" for p in prs)
-        lines.append(f"| [{md(project['label'])}](https://github.com/{project['repository']}) | {links} |")
     lines += ['', '</details>', '', END]
     return "\n".join(lines)
 

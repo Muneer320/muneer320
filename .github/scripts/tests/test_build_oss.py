@@ -38,11 +38,15 @@ class OssTests(unittest.TestCase):
 
     def test_readme_boundaries_and_draft_escaping(self):
         row = pr(state="OPEN", isDraft=True, title="fix | [link](bad) <img>")
-        block = oss.build_block([row], self.config, "16 Nov 2026")
+        self.config['projects'][0]['summary'] = ''
+        self.config['highlights'] = [{'label': 'SDK', 'repositories': ['upstream/sdk'], 'summary': 'SDK fixes.'}]
+        merged = pr(number=2, url='https://github.com/upstream/sdk/pull/2', title=row['title'])
+        block = oss.build_block([row, merged], self.config, "16 Nov 2026")
         original = "before\n" + oss.START + "old\n" + oss.END + "\nHolopin\n<!--STATS:START-->untouched"
         updated = oss.replace_block(original, block)
         self.assertTrue(updated.startswith("before\n")); self.assertTrue(updated.endswith("\nHolopin\n<!--STATS:START-->untouched"))
-        self.assertIn("(draft)", block); self.assertIn("&#124;", block); self.assertNotIn("<img>", block)
+        self.assertIn("Draft #1", block); self.assertIn("&#124;", block); self.assertNotIn("<img>", block)
+        self.assertNotIn('In review', block)
         with self.assertRaises(ValueError): oss.replace_block(original + oss.END, block)
 
     def test_api_failure_does_not_rewrite_readme(self):
