@@ -299,11 +299,5 @@
       "summary": "Added PostgreSQL CHECKPOINT parsing with regression coverage for supported statement forms."
     }
   ],
-  "reports": [
-    {
-      "repository": "NVIDIA/cuda-python",
-      "number": 3413,
-      "fix_pr": 3418
-    }
-  ]
+  "reports": []
 }

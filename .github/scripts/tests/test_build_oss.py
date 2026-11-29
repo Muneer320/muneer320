@@ -108,6 +108,9 @@ class OssTests(unittest.TestCase):
         self.assertNotIn('Open #3', card)
         self.assertIn('[#1]', block)  # Still present in the full merged record.
         self.assertIn('My report #9', block)  # Reports remain visible outside cards.
+        self.assertIn('Merged OSS PRs', block)
+        self.assertIn('Projects with merged work', block)
+        self.assertNotIn('Open OSS PRs', block)
 
 
 if __name__ == "__main__": unittest.main()

@@ -247,13 +247,12 @@ I work on the edges that are easy to miss: serialization, filesystem paths, subp
 
 <table align="center">
 <tr>
-<td align="center" width="33%"><h3>51</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
-<td align="center" width="33%"><h3>22</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
-<td align="center" width="33%"><h3>21</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Open OSS PRs</b></sub></td>
+<td align="center" width="50%"><h3>51</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
+<td align="center" width="50%"><h3>22</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
 </tr>
 </table>
 
-<p align="center"><sub>Selected external projects · All-time contributions · Updated 30 Nov 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover authored PRs only. Bug reports are credited separately.</sub></p>
+<p align="center"><sub>Selected external projects · All-time contributions · Updated 30 Nov 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
 
 <table>
 <tr>
@@ -329,8 +328,6 @@ Added PostgreSQL CHECKPOINT parsing with regression coverage for supported state
 </td>
 </tr>
 </table>
-
-**Bug report · NVIDIA/cuda-python:** [My report #3413](https://github.com/NVIDIA/cuda-python/issues/3413) · [maintainer fix merged #3418](https://github.com/NVIDIA/cuda-python/pull/3418). Credited separately from authored PRs.
 
 <details>
 <summary><b>All selected merged contributions</b></summary>

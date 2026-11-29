@@ -128,15 +128,16 @@ def fetch_reports(config: dict) -> list[dict]:
 
 def build_block(rows: list[dict], config: dict, stamp: str, reports: list[dict] | None = None) -> str:
     reports = reports or []
-    merged, opened = defaultdict(list), defaultdict(list)
+    merged = defaultdict(list)
     for row in rows:
-        (merged if row["state"] == "MERGED" else opened)[row["repository"]["nameWithOwner"].lower()].append(row)
-    merged_count = sum(map(len, merged.values())); open_count = sum(map(len, opened.values()))
+        if row["state"] == "MERGED":
+            merged[row["repository"]["nameWithOwner"].lower()].append(row)
+    merged_count = sum(map(len, merged.values()))
     lines = [START, "", '<table align="center">', '<tr>']
-    for count, label in [(merged_count, "Merged OSS PRs"), (len(merged), "Projects with merged work"), (open_count, "Open OSS PRs")]:
-        lines.append(f'<td align="center" width="33%"><h3>{count}</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>{label}</b></sub></td>')
+    for count, label in [(merged_count, "Merged OSS PRs"), (len(merged), "Projects with merged work")]:
+        lines.append(f'<td align="center" width="50%"><h3>{count}</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>{label}</b></sub></td>')
     lines += ['</tr>', '</table>', '',
-              f'<p align="center"><sub>Selected external projects · All-time contributions · Updated {stamp} · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover authored PRs only. Bug reports are credited separately.</sub></p>', '', '<table>']
+              f'<p align="center"><sub>Selected external projects · All-time contributions · Updated {stamp} · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>', '', '<table>']
     cards = []
     for highlight in config.get("highlights", []):
         if "report" in highlight:
