@@ -470,9 +470,9 @@ Added PostgreSQL CHECKPOINT parsing with regression coverage for supported state
 
 <!--STATS:START-->
 
-<sub><b>35</b> public repos · <b>75</b> stars · <b>18</b> forks · <b>3,545</b> contributions · <b>218</b> PRs opened (12 mo)</sub><br>
+<sub><b>35</b> public repos · <b>76</b> stars · <b>18</b> forks · <b>3,512</b> contributions · <b>219</b> PRs opened (12 mo)</sub><br>
 <sub>By bytes: JavaScript 28% · Python 28% · TypeScript 15% · Go 11% · CSS 6% · Rust 5%</sub><br>
-<sub><i>Verified against the GitHub API on 29 Nov 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
+<sub><i>Verified against the GitHub API on 30 Nov 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
 
 <!--STATS:END-->
 
