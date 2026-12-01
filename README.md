@@ -247,12 +247,12 @@ I work on the edges that are easy to miss: serialization, filesystem paths, subp
 
 <table align="center">
 <tr>
-<td align="center" width="50%"><h3>51</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
-<td align="center" width="50%"><h3>22</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
+<td align="center" width="50%"><h3>58</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
+<td align="center" width="50%"><h3>26</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
 </tr>
 </table>
 
-<p align="center"><sub>Selected external projects · All-time contributions · Updated 30 Nov 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
+<p align="center"><sub>Selected external projects · All-time contributions · Updated 01 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
 
 <table>
 <tr>
@@ -342,15 +342,19 @@ Added PostgreSQL CHECKPOINT parsing with regression coverage for supported state
 | **[virtualenv](https://github.com/pypa/virtualenv)** | **1 merged PR.** Passed the caller&#x27;s environment consistently to subprocesses instead of falling back to the host environment. | [#3542](https://github.com/pypa/virtualenv/pull/3542) |
 | **[WaGram Desk Lite](https://github.com/rayss868/WaGramDeskLite)** | **4 merged PRs.** Fixed Windows tray text and icons, startup account selection and external-link handling. | [#12](https://github.com/rayss868/WaGramDeskLite/pull/12) · [#13](https://github.com/rayss868/WaGramDeskLite/pull/13) · [#14](https://github.com/rayss868/WaGramDeskLite/pull/14) · [#15](https://github.com/rayss868/WaGramDeskLite/pull/15) |
 | **[pytest-httpserver](https://github.com/csernazs/pytest-httpserver)** | **3 merged PRs.** Reduced temporary allocations when counting matching requests, corrected JSON response header types and added the release note. | [#550](https://github.com/csernazs/pytest-httpserver/pull/550) · [#554](https://github.com/csernazs/pytest-httpserver/pull/554) · [#555](https://github.com/csernazs/pytest-httpserver/pull/555) |
-| **[Gookit · filter](https://github.com/gookit/filter)** | **1 merged PR.** Preserved URL fragments through filter dispatch. | [#97](https://github.com/gookit/filter/pull/97) |
+| **[Gookit · filter](https://github.com/gookit/filter)** | **2 merged PRs.** Preserved URL fragments through filter dispatch. | [#97](https://github.com/gookit/filter/pull/97) · [#98](https://github.com/gookit/filter/pull/98) |
 | **[Gookit · config](https://github.com/gookit/config)** | **1 merged PR.** Preserved configuration files when export encoding fails. | [#239](https://github.com/gookit/config/pull/239) |
 | **[Gookit · validate](https://github.com/gookit/validate)** | **1 merged PR.** Accepted either JPEG extension alias in image-validation rules. | [#364](https://github.com/gookit/validate/pull/364) |
-| **[Gookit · goutil](https://github.com/gookit/goutil)** | **1 merged PR.** Closed library-owned files after string reads and MIME detection. | [#330](https://github.com/gookit/goutil/pull/330) |
-| **[Gookit · color](https://github.com/gookit/color)** | **1 merged PR.** Restored outer text styles after nested color resets. | [#138](https://github.com/gookit/color/pull/138) |
+| **[Gookit · goutil](https://github.com/gookit/goutil)** | **2 merged PRs.** Closed library-owned files after string reads and MIME detection. | [#330](https://github.com/gookit/goutil/pull/330) · [#331](https://github.com/gookit/goutil/pull/331) |
+| **[Gookit · color](https://github.com/gookit/color)** | **2 merged PRs.** Restored outer text styles after nested color resets. | [#138](https://github.com/gookit/color/pull/138) · [#139](https://github.com/gookit/color/pull/139) |
+| **[mimetype](https://github.com/gabriel-vasile/mimetype)** | **1 merged PR.** Detect big-endian binary CPIO archives | [#869](https://github.com/gabriel-vasile/mimetype/pull/869) |
+| **[gocron](https://github.com/go-co-op/gocron)** | **1 merged PR.** fix(job): honor skip policy for nonexistent calendar dates | [#1020](https://github.com/go-co-op/gocron/pull/1020) |
 | **[Kong](https://github.com/alecthomas/kong)** | **1 merged PR.** Avoided repeated string copies when splitting escaped flag values. | [#691](https://github.com/alecthomas/kong/pull/691) |
 | **[Pydash](https://github.com/dgilland/pydash)** | **2 merged PRs.** Preserved finite means and slopes when intermediate large-number conversions overflow. | [#502](https://github.com/dgilland/pydash/pull/502) · [#506](https://github.com/dgilland/pydash/pull/506) |
 | **[Chroma](https://github.com/alecthomas/chroma)** | **12 merged PRs.** Lexer and format-detection fixes for Python, TOML, CMake, Terraform/HCL, GDScript, LLVM, C23 and Rust; NDJSON recognition and fixture recording. | [#1537](https://github.com/alecthomas/chroma/pull/1537) · [#1538](https://github.com/alecthomas/chroma/pull/1538) · [#1539](https://github.com/alecthomas/chroma/pull/1539) · [#1541](https://github.com/alecthomas/chroma/pull/1541) · [#1542](https://github.com/alecthomas/chroma/pull/1542) · [#1544](https://github.com/alecthomas/chroma/pull/1544) · [#1546](https://github.com/alecthomas/chroma/pull/1546) · [#1548](https://github.com/alecthomas/chroma/pull/1548) · [#1550](https://github.com/alecthomas/chroma/pull/1550) · [#1552](https://github.com/alecthomas/chroma/pull/1552) · [#1556](https://github.com/alecthomas/chroma/pull/1556) · [#1557](https://github.com/alecthomas/chroma/pull/1557) |
 | **[python-semver](https://github.com/python-semver/python-semver)** | **1 merged PR.** Updated contributor testing instructions for supported Python environments. | [#525](https://github.com/python-semver/python-semver/pull/525) |
+| **[pytest-order](https://github.com/pytest-dev/pytest-order)** | **1 merged PR.** Resolve relative class markers for nested classes | [#281](https://github.com/pytest-dev/pytest-order/pull/281) |
+| **[Google · go-github](https://github.com/google/go-github)** | **1 merged PR.** fix: Preserve empty runner-group workflow lists | [#4735](https://github.com/google/go-github/pull/4735) |
 | **[Tinybench](https://github.com/tinylibs/tinybench)** | **1 merged PR.** Handled process polyfills that provide hrtime without the Node.js version field. | [#752](https://github.com/tinylibs/tinybench/pull/752) |
 | **[bibsnbub](https://github.com/Women-Devs-SG/bibsnbub)** | **1 merged PR.** Fixed search-input caret behavior on the first character. | [#18](https://github.com/Women-Devs-SG/bibsnbub/pull/18) |
 | **[Hand-sign Cricket](https://github.com/aavvvacado/Hand-sign-Cricket)** | **1 merged PR.** Added configurable bot difficulty and opponent-pattern learning. | [#8](https://github.com/aavvvacado/Hand-sign-Cricket/pull/8) |
@@ -470,9 +474,9 @@ Added PostgreSQL CHECKPOINT parsing with regression coverage for supported state
 
 <!--STATS:START-->
 
-<sub><b>35</b> public repos · <b>76</b> stars · <b>18</b> forks · <b>3,512</b> contributions · <b>219</b> PRs opened (12 mo)</sub><br>
-<sub>By bytes: JavaScript 28% · Python 28% · TypeScript 15% · Go 11% · CSS 6% · Rust 5%</sub><br>
-<sub><i>Verified against the GitHub API on 30 Nov 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
+<sub><b>36</b> public repos · <b>78</b> stars · <b>18</b> forks · <b>3,532</b> contributions · <b>223</b> PRs opened (12 mo)</sub><br>
+<sub>By bytes: Python 29% · JavaScript 28% · TypeScript 15% · Go 10% · CSS 6% · HTML 5%</sub><br>
+<sub><i>Verified against the GitHub API on 01 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
 
 <!--STATS:END-->
 
