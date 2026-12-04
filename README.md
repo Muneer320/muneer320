@@ -247,12 +247,12 @@ I work on the edges that are easy to miss: serialization, filesystem paths, subp
 
 <table align="center">
 <tr>
-<td align="center" width="50%"><h3>61</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
+<td align="center" width="50%"><h3>65</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
 <td align="center" width="50%"><h3>27</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
 </tr>
 </table>
 
-<p align="center"><sub>Selected external projects · All-time contributions · Updated 03 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
+<p align="center"><sub>Selected external projects · All-time contributions · Updated 04 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
 
 <table>
 <tr>
@@ -260,7 +260,7 @@ I work on the edges that are easy to miss: serialization, filesystem paths, subp
 
 ### [Microsoft · Kiota Python](https://github.com/microsoft/kiota-python)
 
-<sub><b>8 merged PRs</b></sub>
+<sub><b>9 merged PRs</b></sub>
 
 Fixed SDK serialization and request handling, including durations, enum values, media types, form fields and DST-aware datetimes.
 
@@ -271,7 +271,7 @@ Fixed SDK serialization and request handling, including durations, enum values, 
 
 ### [Chroma · syntax highlighting](https://github.com/alecthomas/chroma)
 
-<sub><b>13 merged PRs</b></sub>
+<sub><b>14 merged PRs</b></sub>
 
 Improved lexer correctness across Python, TOML, CMake, Terraform/HCL, C23, Rust and other languages; added NDJSON recognition.
 
@@ -334,7 +334,7 @@ Added PostgreSQL CHECKPOINT parsing with regression coverage for supported state
 
 | Project | Contribution | Merged PRs |
 |---|---|---|
-| **[Microsoft · Kiota Python](https://github.com/microsoft/kiota-python)** | **8 merged PRs.** ISO 8601 durations, enum wire values and zero-valued members, media-type matching, form field names and DST-aware datetime parameters. | [#870](https://github.com/microsoft/kiota-python/pull/870) · [#872](https://github.com/microsoft/kiota-python/pull/872) · [#875](https://github.com/microsoft/kiota-python/pull/875) · [#889](https://github.com/microsoft/kiota-python/pull/889) · [#893](https://github.com/microsoft/kiota-python/pull/893) · [#895](https://github.com/microsoft/kiota-python/pull/895) · [#920](https://github.com/microsoft/kiota-python/pull/920) · [#922](https://github.com/microsoft/kiota-python/pull/922) |
+| **[Microsoft · Kiota Python](https://github.com/microsoft/kiota-python)** | **9 merged PRs.** ISO 8601 durations, enum wire values and zero-valued members, media-type matching, form field names and DST-aware datetime parameters. | [#870](https://github.com/microsoft/kiota-python/pull/870) · [#872](https://github.com/microsoft/kiota-python/pull/872) · [#875](https://github.com/microsoft/kiota-python/pull/875) · [#889](https://github.com/microsoft/kiota-python/pull/889) · [#893](https://github.com/microsoft/kiota-python/pull/893) · [#895](https://github.com/microsoft/kiota-python/pull/895) · [#920](https://github.com/microsoft/kiota-python/pull/920) · [#922](https://github.com/microsoft/kiota-python/pull/922) · [#944](https://github.com/microsoft/kiota-python/pull/944) |
 | **[SQLFluff](https://github.com/sqlfluff/sqlfluff)** | **1 merged PR.** PostgreSQL CHECKPOINT parsing. | [#9028](https://github.com/sqlfluff/sqlfluff/pull/9028) |
 | **[commit-msg](https://github.com/DFanso/commit-msg)** | **6 merged PRs.** LLM provider interface, Groq support, secret scrubbing, interactive commit review, Git-change tests and terminal formatting. | [#34](https://github.com/DFanso/commit-msg/pull/34) · [#45](https://github.com/DFanso/commit-msg/pull/45) · [#67](https://github.com/DFanso/commit-msg/pull/67) · [#74](https://github.com/DFanso/commit-msg/pull/74) · [#78](https://github.com/DFanso/commit-msg/pull/78) · [#99](https://github.com/DFanso/commit-msg/pull/99) |
 | **[Apache DataFusion](https://github.com/apache/datafusion)** | **1 merged PR.** fix: ignore filenames when parsing Hive partitions | [#27151](https://github.com/apache/datafusion/pull/27151) |
@@ -342,17 +342,17 @@ Added PostgreSQL CHECKPOINT parsing with regression coverage for supported state
 | **[virtualenv](https://github.com/pypa/virtualenv)** | **1 merged PR.** Passed the caller&#x27;s environment consistently to subprocesses instead of falling back to the host environment. | [#3542](https://github.com/pypa/virtualenv/pull/3542) |
 | **[WaGram Desk Lite](https://github.com/rayss868/WaGramDeskLite)** | **4 merged PRs.** Fixed Windows tray text and icons, startup account selection and external-link handling. | [#12](https://github.com/rayss868/WaGramDeskLite/pull/12) · [#13](https://github.com/rayss868/WaGramDeskLite/pull/13) · [#14](https://github.com/rayss868/WaGramDeskLite/pull/14) · [#15](https://github.com/rayss868/WaGramDeskLite/pull/15) |
 | **[pytest-httpserver](https://github.com/csernazs/pytest-httpserver)** | **3 merged PRs.** Reduced temporary allocations when counting matching requests, corrected JSON response header types and added the release note. | [#550](https://github.com/csernazs/pytest-httpserver/pull/550) · [#554](https://github.com/csernazs/pytest-httpserver/pull/554) · [#555](https://github.com/csernazs/pytest-httpserver/pull/555) |
-| **[go-pretty](https://github.com/jedib0t/go-pretty)** | **1 merged PR.** Preserve escape sequences when changing text case | [#478](https://github.com/jedib0t/go-pretty/pull/478) |
+| **[go-pretty](https://github.com/jedib0t/go-pretty)** | **2 merged PRs.** Preserve escape sequences when changing text case; Respect display width when padding with wide runes | [#478](https://github.com/jedib0t/go-pretty/pull/478) · [#481](https://github.com/jedib0t/go-pretty/pull/481) |
 | **[Gookit · filter](https://github.com/gookit/filter)** | **2 merged PRs.** Preserved URL fragments through filter dispatch. | [#97](https://github.com/gookit/filter/pull/97) · [#98](https://github.com/gookit/filter/pull/98) |
 | **[Gookit · config](https://github.com/gookit/config)** | **2 merged PRs.** Preserved configuration files when export encoding fails. | [#239](https://github.com/gookit/config/pull/239) · [#240](https://github.com/gookit/config/pull/240) |
 | **[Gookit · validate](https://github.com/gookit/validate)** | **1 merged PR.** Accepted either JPEG extension alias in image-validation rules. | [#364](https://github.com/gookit/validate/pull/364) |
 | **[Gookit · goutil](https://github.com/gookit/goutil)** | **2 merged PRs.** Closed library-owned files after string reads and MIME detection. | [#330](https://github.com/gookit/goutil/pull/330) · [#331](https://github.com/gookit/goutil/pull/331) |
-| **[Gookit · color](https://github.com/gookit/color)** | **2 merged PRs.** Restored outer text styles after nested color resets. | [#138](https://github.com/gookit/color/pull/138) · [#139](https://github.com/gookit/color/pull/139) |
+| **[Gookit · color](https://github.com/gookit/color)** | **3 merged PRs.** Restored outer text styles after nested color resets. | [#138](https://github.com/gookit/color/pull/138) · [#139](https://github.com/gookit/color/pull/139) · [#140](https://github.com/gookit/color/pull/140) |
 | **[mimetype](https://github.com/gabriel-vasile/mimetype)** | **1 merged PR.** Detect big-endian binary CPIO archives | [#869](https://github.com/gabriel-vasile/mimetype/pull/869) |
 | **[gocron](https://github.com/go-co-op/gocron)** | **1 merged PR.** fix(job): honor skip policy for nonexistent calendar dates | [#1020](https://github.com/go-co-op/gocron/pull/1020) |
 | **[Kong](https://github.com/alecthomas/kong)** | **1 merged PR.** Avoided repeated string copies when splitting escaped flag values. | [#691](https://github.com/alecthomas/kong/pull/691) |
 | **[Pydash](https://github.com/dgilland/pydash)** | **2 merged PRs.** Preserved finite means and slopes when intermediate large-number conversions overflow. | [#502](https://github.com/dgilland/pydash/pull/502) · [#506](https://github.com/dgilland/pydash/pull/506) |
-| **[Chroma](https://github.com/alecthomas/chroma)** | **13 merged PRs.** Lexer and format-detection fixes for Python, TOML, CMake, Terraform/HCL, GDScript, LLVM, C23 and Rust; NDJSON recognition and fixture recording. | [#1537](https://github.com/alecthomas/chroma/pull/1537) · [#1538](https://github.com/alecthomas/chroma/pull/1538) · [#1539](https://github.com/alecthomas/chroma/pull/1539) · [#1541](https://github.com/alecthomas/chroma/pull/1541) · [#1542](https://github.com/alecthomas/chroma/pull/1542) · [#1544](https://github.com/alecthomas/chroma/pull/1544) · [#1546](https://github.com/alecthomas/chroma/pull/1546) · [#1548](https://github.com/alecthomas/chroma/pull/1548) · [#1550](https://github.com/alecthomas/chroma/pull/1550) · [#1552](https://github.com/alecthomas/chroma/pull/1552) · [#1556](https://github.com/alecthomas/chroma/pull/1556) · [#1557](https://github.com/alecthomas/chroma/pull/1557) · [#1575](https://github.com/alecthomas/chroma/pull/1575) |
+| **[Chroma](https://github.com/alecthomas/chroma)** | **14 merged PRs.** Lexer and format-detection fixes for Python, TOML, CMake, Terraform/HCL, GDScript, LLVM, C23 and Rust; NDJSON recognition and fixture recording. | [#1537](https://github.com/alecthomas/chroma/pull/1537) · [#1538](https://github.com/alecthomas/chroma/pull/1538) · [#1539](https://github.com/alecthomas/chroma/pull/1539) · [#1541](https://github.com/alecthomas/chroma/pull/1541) · [#1542](https://github.com/alecthomas/chroma/pull/1542) · [#1544](https://github.com/alecthomas/chroma/pull/1544) · [#1546](https://github.com/alecthomas/chroma/pull/1546) · [#1548](https://github.com/alecthomas/chroma/pull/1548) · [#1550](https://github.com/alecthomas/chroma/pull/1550) · [#1552](https://github.com/alecthomas/chroma/pull/1552) · [#1556](https://github.com/alecthomas/chroma/pull/1556) · [#1557](https://github.com/alecthomas/chroma/pull/1557) · [#1575](https://github.com/alecthomas/chroma/pull/1575) · [#1582](https://github.com/alecthomas/chroma/pull/1582) |
 | **[python-semver](https://github.com/python-semver/python-semver)** | **1 merged PR.** Updated contributor testing instructions for supported Python environments. | [#525](https://github.com/python-semver/python-semver/pull/525) |
 | **[pytest-order](https://github.com/pytest-dev/pytest-order)** | **1 merged PR.** Resolve relative class markers for nested classes | [#281](https://github.com/pytest-dev/pytest-order/pull/281) |
 | **[Google · go-github](https://github.com/google/go-github)** | **1 merged PR.** fix: Preserve empty runner-group workflow lists | [#4735](https://github.com/google/go-github/pull/4735) |
@@ -475,9 +475,9 @@ Added PostgreSQL CHECKPOINT parsing with regression coverage for supported state
 
 <!--STATS:START-->
 
-<sub><b>37</b> public repos · <b>79</b> stars · <b>19</b> forks · <b>3,569</b> contributions · <b>235</b> PRs opened (12 mo)</sub><br>
-<sub>By bytes: Python 29% · JavaScript 28% · TypeScript 15% · Go 10% · CSS 6% · HTML 5%</sub><br>
-<sub><i>Verified against the GitHub API on 02 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
+<sub><b>37</b> public repos · <b>80</b> stars · <b>20</b> forks · <b>3,708</b> contributions · <b>251</b> PRs opened (12 mo)</sub><br>
+<sub>By bytes: Python 29% · JavaScript 27% · TypeScript 14% · Go 10% · Rust 6% · CSS 5%</sub><br>
+<sub><i>Verified against the GitHub API on 04 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
 
 <!--STATS:END-->
 
