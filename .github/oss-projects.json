@@ -29,7 +29,7 @@
     {
       "repository": "microsoft/kiota-python",
       "label": "Microsoft · Kiota Python",
-      "summary": "ISO 8601 durations, enum wire values and zero-valued members, media-type matching, form field names and DST-aware datetime parameters."
+      "summary": "ISO 8601 durations, enum wire values, media types, form fields, DST-aware datetimes and UTC Retry-After dates."
     },
     {
       "repository": "sqlfluff/sqlfluff",
@@ -124,17 +124,17 @@
     {
       "repository": "gookit/validate",
       "label": "Gookit · validate",
-      "summary": "Accepted either JPEG extension alias in image-validation rules."
+      "summary": "Accepted JPEG extension aliases and rejected invalid slice and array path indexes."
     },
     {
       "repository": "gookit/goutil",
       "label": "Gookit · goutil",
-      "summary": "Closed library-owned files after string reads and MIME detection."
+      "summary": "Closed library-owned files, fixed Windows filename filters and stopped inclusive ranges at MaxInt."
     },
     {
       "repository": "gookit/color",
       "label": "Gookit · color",
-      "summary": "Restored outer text styles after nested color resets."
+      "summary": "Preserved nested styles, parsed tags with spaced attributes and retained default colors in conversion helpers."
     },
     {
       "repository": "gabriel-vasile/mimetype",
@@ -164,7 +164,7 @@
     {
       "repository": "alecthomas/chroma",
       "label": "Chroma",
-      "summary": "Lexer and format-detection fixes for Python, TOML, CMake, Terraform/HCL, GDScript, LLVM, C23 and Rust; NDJSON recognition and fixture recording."
+      "summary": "Lexer and format-detection fixes for Python, YAML, TOML, CMake, Terraform/HCL, GDScript, LLVM, C23 and Rust; NDJSON recognition and fixture recording."
     },
     {
       "repository": "pallets-eco/flask-caching",
@@ -225,6 +225,36 @@
       "repository": "datavorous/datavorous",
       "label": "Datavorous",
       "summary": "Improved tracker usability and readability, with bug fixes."
+    },
+    {
+      "repository": "gookit/gcli",
+      "label": "Gookit · gcli",
+      "summary": "Fixed completion detection after -- and double application of argument handlers."
+    },
+    {
+      "repository": "dromara/carbon",
+      "label": "Carbon",
+      "summary": "Handled JSON string escapes across date and timestamp types while preserving numeric-year input."
+    },
+    {
+      "repository": "vacanza/holidays",
+      "label": "Holidays",
+      "summary": "Accepted Unix timestamp zero as a date-slice bound while retaining missing-bound validation."
+    },
+    {
+      "repository": "olekukonko/tablewriter",
+      "label": "Tablewriter",
+      "summary": "Kept joined emoji, flags and combining characters intact when wrapping table cells."
+    },
+    {
+      "repository": "gookit/slog",
+      "label": "Gookit · slog",
+      "summary": "Reset pooled record metadata between messages and preserved colliding JSON custom fields."
+    },
+    {
+      "repository": "gookit/event",
+      "label": "Gookit · event",
+      "summary": "Removed one-shot wildcard and whitespace-normalized listeners after their first call."
     }
   ],
   "highlights": [
@@ -237,9 +267,9 @@
       "featured_prs": [
         872,
         920,
-        922
+        944
       ],
-      "summary": "Fixed SDK serialization and request handling, including durations, enum values, media types, form fields and DST-aware datetimes."
+      "summary": "Fixed SDK serialization and request handling, including durations, enum values, media types and UTC retry dates."
     },
     {
       "label": "Chroma · syntax highlighting",
@@ -249,10 +279,10 @@
       "merged_only": true,
       "featured_prs": [
         1537,
-        1541,
-        1557
+        1557,
+        1582
       ],
-      "summary": "Improved lexer correctness across Python, TOML, CMake, Terraform/HCL, C23, Rust and other languages; added NDJSON recognition."
+      "summary": "Improved lexer correctness across Python, YAML, TOML, CMake, Terraform/HCL, C23 and Rust; added NDJSON recognition."
     },
     {
       "label": "Apache DataFusion",
@@ -288,15 +318,15 @@
       "summary": "Included experimental checks in the MCP catalog by reading their metadata from the check definitions."
     },
     {
-      "label": "SQLFluff",
+      "label": "Google · go-github",
       "repositories": [
-        "sqlfluff/sqlfluff"
+        "google/go-github"
       ],
       "merged_only": true,
       "featured_prs": [
-        9028
+        4735
       ],
-      "summary": "Added PostgreSQL CHECKPOINT parsing with regression coverage for supported statement forms."
+      "summary": "Preserved explicitly empty workflow lists in runner-group API requests, including when removing network configurations."
     }
   ],
   "reports": []
