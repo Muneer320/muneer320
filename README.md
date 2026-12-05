@@ -247,12 +247,12 @@ I work on the edges that are easy to miss: serialization, filesystem paths, subp
 
 <table align="center">
 <tr>
-<td align="center" width="50%"><h3>65</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
+<td align="center" width="50%"><h3>69</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
 <td align="center" width="50%"><h3>27</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
 </tr>
 </table>
 
-<p align="center"><sub>Selected external projects · All-time contributions · Updated 04 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
+<p align="center"><sub>Selected external projects · All-time contributions · Updated 05 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
 
 <table>
 <tr>
@@ -345,9 +345,9 @@ Added PostgreSQL CHECKPOINT parsing with regression coverage for supported state
 | **[go-pretty](https://github.com/jedib0t/go-pretty)** | **2 merged PRs.** Preserve escape sequences when changing text case; Respect display width when padding with wide runes | [#478](https://github.com/jedib0t/go-pretty/pull/478) · [#481](https://github.com/jedib0t/go-pretty/pull/481) |
 | **[Gookit · filter](https://github.com/gookit/filter)** | **2 merged PRs.** Preserved URL fragments through filter dispatch. | [#97](https://github.com/gookit/filter/pull/97) · [#98](https://github.com/gookit/filter/pull/98) |
 | **[Gookit · config](https://github.com/gookit/config)** | **2 merged PRs.** Preserved configuration files when export encoding fails. | [#239](https://github.com/gookit/config/pull/239) · [#240](https://github.com/gookit/config/pull/240) |
-| **[Gookit · validate](https://github.com/gookit/validate)** | **1 merged PR.** Accepted either JPEG extension alias in image-validation rules. | [#364](https://github.com/gookit/validate/pull/364) |
-| **[Gookit · goutil](https://github.com/gookit/goutil)** | **2 merged PRs.** Closed library-owned files after string reads and MIME detection. | [#330](https://github.com/gookit/goutil/pull/330) · [#331](https://github.com/gookit/goutil/pull/331) |
-| **[Gookit · color](https://github.com/gookit/color)** | **3 merged PRs.** Restored outer text styles after nested color resets. | [#138](https://github.com/gookit/color/pull/138) · [#139](https://github.com/gookit/color/pull/139) · [#140](https://github.com/gookit/color/pull/140) |
+| **[Gookit · validate](https://github.com/gookit/validate)** | **2 merged PRs.** Accepted either JPEG extension alias in image-validation rules. | [#364](https://github.com/gookit/validate/pull/364) · [#368](https://github.com/gookit/validate/pull/368) |
+| **[Gookit · goutil](https://github.com/gookit/goutil)** | **4 merged PRs.** Closed library-owned files after string reads and MIME detection. | [#330](https://github.com/gookit/goutil/pull/330) · [#331](https://github.com/gookit/goutil/pull/331) · [#333](https://github.com/gookit/goutil/pull/333) · [#337](https://github.com/gookit/goutil/pull/337) |
+| **[Gookit · color](https://github.com/gookit/color)** | **4 merged PRs.** Restored outer text styles after nested color resets. | [#138](https://github.com/gookit/color/pull/138) · [#139](https://github.com/gookit/color/pull/139) · [#140](https://github.com/gookit/color/pull/140) · [#145](https://github.com/gookit/color/pull/145) |
 | **[mimetype](https://github.com/gabriel-vasile/mimetype)** | **1 merged PR.** Detect big-endian binary CPIO archives | [#869](https://github.com/gabriel-vasile/mimetype/pull/869) |
 | **[gocron](https://github.com/go-co-op/gocron)** | **1 merged PR.** fix(job): honor skip policy for nonexistent calendar dates | [#1020](https://github.com/go-co-op/gocron/pull/1020) |
 | **[Kong](https://github.com/alecthomas/kong)** | **1 merged PR.** Avoided repeated string copies when splitting escaped flag values. | [#691](https://github.com/alecthomas/kong/pull/691) |
@@ -475,9 +475,9 @@ Added PostgreSQL CHECKPOINT parsing with regression coverage for supported state
 
 <!--STATS:START-->
 
-<sub><b>37</b> public repos · <b>80</b> stars · <b>20</b> forks · <b>3,708</b> contributions · <b>251</b> PRs opened (12 mo)</sub><br>
+<sub><b>38</b> public repos · <b>80</b> stars · <b>23</b> forks · <b>3,786</b> contributions · <b>266</b> PRs opened (12 mo)</sub><br>
 <sub>By bytes: Python 29% · JavaScript 27% · TypeScript 14% · Go 10% · Rust 6% · CSS 5%</sub><br>
-<sub><i>Verified against the GitHub API on 04 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
+<sub><i>Verified against the GitHub API on 05 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
 
 <!--STATS:END-->
 
