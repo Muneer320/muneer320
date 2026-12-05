@@ -241,7 +241,7 @@ A consequence notebook for “what if?” questions. Explore connected effects, 
 
 ## Open source contributions
 
-I work on the edges that are easy to miss: serialization, filesystem paths, subprocess environments and the tools around them.
+Much of my upstream work is in **Go**: API clients, syntax highlighting, security tooling, schedulers and the **Gookit libraries**. I also contribute to Python and Rust projects, focusing on serialization, paths and process behavior.
 
 <!--OSS:START-->
 
@@ -269,7 +269,7 @@ Fixed SDK serialization and request handling, including durations, enum values, 
 </td>
 <td width="50%" valign="top">
 
-### [Chroma · syntax highlighting](https://github.com/alecthomas/chroma)
+### [Chroma · Go lexers](https://github.com/alecthomas/chroma)
 
 <sub><b>14 merged PRs</b></sub>
 
@@ -293,13 +293,13 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 </td>
 <td width="50%" valign="top">
 
-### [Python Packaging · virtualenv](https://github.com/pypa/virtualenv)
+### [Gookit · Go libraries](https://github.com/gookit/goutil)
 
-<sub><b>1 merged PR</b></sub>
+<sub><b>19 merged PRs</b></sub>
 
-Made environment discovery and subprocess execution consistently respect the environment supplied by the caller.
+Contributed across eight libraries: CLI argument handling, configuration, validation, utilities, terminal colors, logging, events and filters.
 
-[Merged #3542](https://github.com/pypa/virtualenv/pull/3542)
+[Merged #181](https://github.com/gookit/gcli/pull/181) · [Merged #337](https://github.com/gookit/goutil/pull/337) · [Merged #188](https://github.com/gookit/slog/pull/188)
 
 </td>
 </tr>

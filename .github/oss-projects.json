@@ -272,7 +272,7 @@
       "summary": "Fixed SDK serialization and request handling, including durations, enum values, media types and UTC retry dates."
     },
     {
-      "label": "Chroma · syntax highlighting",
+      "label": "Chroma · Go lexers",
       "repositories": [
         "alecthomas/chroma"
       ],
@@ -296,15 +296,24 @@
       "summary": "Fixed Hive partition discovery so filenames containing an equals sign are not mistaken for partition directories."
     },
     {
-      "label": "Python Packaging · virtualenv",
+      "label": "Gookit · Go libraries",
       "repositories": [
-        "pypa/virtualenv"
+        "gookit/goutil",
+        "gookit/gcli",
+        "gookit/color",
+        "gookit/config",
+        "gookit/validate",
+        "gookit/filter",
+        "gookit/slog",
+        "gookit/event"
       ],
       "merged_only": true,
       "featured_prs": [
-        3542
+        337,
+        188,
+        181
       ],
-      "summary": "Made environment discovery and subprocess execution consistently respect the environment supplied by the caller."
+      "summary": "Contributed across eight libraries: CLI argument handling, configuration, validation, utilities, terminal colors, logging, events and filters."
     },
     {
       "label": "OpenSSF · Scorecard",
