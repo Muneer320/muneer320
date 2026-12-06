@@ -247,12 +247,12 @@ Much of my upstream work is in **Go**: API clients, syntax highlighting, securit
 
 <table align="center">
 <tr>
-<td align="center" width="50%"><h3>77</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
+<td align="center" width="50%"><h3>78</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
 <td align="center" width="50%"><h3>33</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
 </tr>
 </table>
 
-<p align="center"><sub>Selected external projects · All-time contributions · Updated 05 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
+<p align="center"><sub>Selected external projects · All-time contributions · Updated 06 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
 
 <table>
 <tr>
@@ -342,7 +342,7 @@ Preserved explicitly empty workflow lists in runner-group API requests, includin
 | **[virtualenv](https://github.com/pypa/virtualenv)** | **1 merged PR.** Passed the caller&#x27;s environment consistently to subprocesses instead of falling back to the host environment. | [#3542](https://github.com/pypa/virtualenv/pull/3542) |
 | **[WaGram Desk Lite](https://github.com/rayss868/WaGramDeskLite)** | **4 merged PRs.** Fixed Windows tray text and icons, startup account selection and external-link handling. | [#12](https://github.com/rayss868/WaGramDeskLite/pull/12) · [#13](https://github.com/rayss868/WaGramDeskLite/pull/13) · [#14](https://github.com/rayss868/WaGramDeskLite/pull/14) · [#15](https://github.com/rayss868/WaGramDeskLite/pull/15) |
 | **[pytest-httpserver](https://github.com/csernazs/pytest-httpserver)** | **3 merged PRs.** Reduced temporary allocations when counting matching requests, corrected JSON response header types and added the release note. | [#550](https://github.com/csernazs/pytest-httpserver/pull/550) · [#554](https://github.com/csernazs/pytest-httpserver/pull/554) · [#555](https://github.com/csernazs/pytest-httpserver/pull/555) |
-| **[go-pretty](https://github.com/jedib0t/go-pretty)** | **2 merged PRs.** Preserve escape sequences when changing text case; Respect display width when padding with wide runes | [#478](https://github.com/jedib0t/go-pretty/pull/478) · [#481](https://github.com/jedib0t/go-pretty/pull/481) |
+| **[go-pretty](https://github.com/jedib0t/go-pretty)** | **3 merged PRs.** Preserve escape sequences when changing text case; Respect display width when padding with wide runes; Preserve whitespace inside escape sequences when aligning and wrapping text | [#478](https://github.com/jedib0t/go-pretty/pull/478) · [#481](https://github.com/jedib0t/go-pretty/pull/481) · [#485](https://github.com/jedib0t/go-pretty/pull/485) |
 | **[Gookit · filter](https://github.com/gookit/filter)** | **2 merged PRs.** Preserved URL fragments through filter dispatch. | [#97](https://github.com/gookit/filter/pull/97) · [#98](https://github.com/gookit/filter/pull/98) |
 | **[Gookit · config](https://github.com/gookit/config)** | **2 merged PRs.** Preserved configuration files when export encoding fails. | [#239](https://github.com/gookit/config/pull/239) · [#240](https://github.com/gookit/config/pull/240) |
 | **[Gookit · validate](https://github.com/gookit/validate)** | **2 merged PRs.** Accepted JPEG extension aliases and rejected invalid slice and array path indexes. | [#364](https://github.com/gookit/validate/pull/364) · [#368](https://github.com/gookit/validate/pull/368) |
@@ -481,9 +481,9 @@ Preserved explicitly empty workflow lists in runner-group API requests, includin
 
 <!--STATS:START-->
 
-<sub><b>38</b> public repos · <b>80</b> stars · <b>23</b> forks · <b>3,819</b> contributions · <b>275</b> PRs opened (12 mo)</sub><br>
+<sub><b>38</b> public repos · <b>82</b> stars · <b>23</b> forks · <b>3,838</b> contributions · <b>281</b> PRs opened (12 mo)</sub><br>
 <sub>By bytes: Python 29% · JavaScript 27% · TypeScript 14% · Go 10% · Rust 6% · CSS 5%</sub><br>
-<sub><i>Verified against the GitHub API on 05 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
+<sub><i>Verified against the GitHub API on 06 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
 
 <!--STATS:END-->
 
