@@ -247,12 +247,12 @@ Much of my upstream work is in **Go**: API clients, syntax highlighting, securit
 
 <table align="center">
 <tr>
-<td align="center" width="50%"><h3>78</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
+<td align="center" width="50%"><h3>90</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
 <td align="center" width="50%"><h3>33</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
 </tr>
 </table>
 
-<p align="center"><sub>Selected external projects · All-time contributions · Updated 06 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
+<p align="center"><sub>Selected external projects · All-time contributions · Updated 07 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
 
 <table>
 <tr>
@@ -295,7 +295,7 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 
 ### [Gookit · Go libraries](https://github.com/gookit/goutil)
 
-<sub><b>19 merged PRs</b></sub>
+<sub><b>31 merged PRs</b></sub>
 
 Contributed across eight libraries: CLI argument handling, configuration, validation, utilities, terminal colors, logging, events and filters.
 
@@ -344,9 +344,9 @@ Preserved explicitly empty workflow lists in runner-group API requests, includin
 | **[pytest-httpserver](https://github.com/csernazs/pytest-httpserver)** | **3 merged PRs.** Reduced temporary allocations when counting matching requests, corrected JSON response header types and added the release note. | [#550](https://github.com/csernazs/pytest-httpserver/pull/550) · [#554](https://github.com/csernazs/pytest-httpserver/pull/554) · [#555](https://github.com/csernazs/pytest-httpserver/pull/555) |
 | **[go-pretty](https://github.com/jedib0t/go-pretty)** | **3 merged PRs.** Preserve escape sequences when changing text case; Respect display width when padding with wide runes; Preserve whitespace inside escape sequences when aligning and wrapping text | [#478](https://github.com/jedib0t/go-pretty/pull/478) · [#481](https://github.com/jedib0t/go-pretty/pull/481) · [#485](https://github.com/jedib0t/go-pretty/pull/485) |
 | **[Gookit · filter](https://github.com/gookit/filter)** | **2 merged PRs.** Preserved URL fragments through filter dispatch. | [#97](https://github.com/gookit/filter/pull/97) · [#98](https://github.com/gookit/filter/pull/98) |
-| **[Gookit · config](https://github.com/gookit/config)** | **2 merged PRs.** Preserved configuration files when export encoding fails. | [#239](https://github.com/gookit/config/pull/239) · [#240](https://github.com/gookit/config/pull/240) |
-| **[Gookit · validate](https://github.com/gookit/validate)** | **2 merged PRs.** Accepted JPEG extension aliases and rejected invalid slice and array path indexes. | [#364](https://github.com/gookit/validate/pull/364) · [#368](https://github.com/gookit/validate/pull/368) |
-| **[Gookit · goutil](https://github.com/gookit/goutil)** | **4 merged PRs.** Closed library-owned files, fixed Windows filename filters and stopped inclusive ranges at MaxInt. | [#330](https://github.com/gookit/goutil/pull/330) · [#331](https://github.com/gookit/goutil/pull/331) · [#333](https://github.com/gookit/goutil/pull/333) · [#337](https://github.com/gookit/goutil/pull/337) |
+| **[Gookit · config](https://github.com/gookit/config)** | **5 merged PRs.** Preserved configuration files when export encoding fails. | [#239](https://github.com/gookit/config/pull/239) · [#240](https://github.com/gookit/config/pull/240) · [#242](https://github.com/gookit/config/pull/242) · [#243](https://github.com/gookit/config/pull/243) · [#244](https://github.com/gookit/config/pull/244) |
+| **[Gookit · validate](https://github.com/gookit/validate)** | **4 merged PRs.** Accepted JPEG extension aliases and rejected invalid slice and array path indexes. | [#364](https://github.com/gookit/validate/pull/364) · [#368](https://github.com/gookit/validate/pull/368) · [#369](https://github.com/gookit/validate/pull/369) · [#370](https://github.com/gookit/validate/pull/370) |
+| **[Gookit · goutil](https://github.com/gookit/goutil)** | **8 merged PRs.** Closed library-owned files, fixed Windows filename filters and stopped inclusive ranges at MaxInt. | [#330](https://github.com/gookit/goutil/pull/330) · [#331](https://github.com/gookit/goutil/pull/331) · [#333](https://github.com/gookit/goutil/pull/333) · [#337](https://github.com/gookit/goutil/pull/337) · [#338](https://github.com/gookit/goutil/pull/338) · [#340](https://github.com/gookit/goutil/pull/340) · [#344](https://github.com/gookit/goutil/pull/344) · [#345](https://github.com/gookit/goutil/pull/345) |
 | **[Gookit · color](https://github.com/gookit/color)** | **4 merged PRs.** Preserved nested styles, parsed tags with spaced attributes and retained default colors in conversion helpers. | [#138](https://github.com/gookit/color/pull/138) · [#139](https://github.com/gookit/color/pull/139) · [#140](https://github.com/gookit/color/pull/140) · [#145](https://github.com/gookit/color/pull/145) |
 | **[mimetype](https://github.com/gabriel-vasile/mimetype)** | **1 merged PR.** Detect big-endian binary CPIO archives | [#869](https://github.com/gabriel-vasile/mimetype/pull/869) |
 | **[gocron](https://github.com/go-co-op/gocron)** | **1 merged PR.** fix(job): honor skip policy for nonexistent calendar dates | [#1020](https://github.com/go-co-op/gocron/pull/1020) |
@@ -361,11 +361,11 @@ Preserved explicitly empty workflow lists in runner-group API requests, includin
 | **[Hand-sign Cricket](https://github.com/aavvvacado/Hand-sign-Cricket)** | **1 merged PR.** Added configurable bot difficulty and opponent-pattern learning. | [#8](https://github.com/aavvvacado/Hand-sign-Cricket/pull/8) |
 | **[sort-image](https://github.com/surajkareppagol/sort-image)** | **1 merged PR.** Added sorting algorithms and visualizer improvements. | [#1](https://github.com/surajkareppagol/sort-image/pull/1) |
 | **[Datavorous](https://github.com/datavorous/datavorous)** | **1 merged PR.** Improved tracker usability and readability, with bug fixes. | [#1](https://github.com/datavorous/datavorous/pull/1) |
-| **[Gookit · gcli](https://github.com/gookit/gcli)** | **2 merged PRs.** Fixed completion detection after -- and double application of argument handlers. | [#180](https://github.com/gookit/gcli/pull/180) · [#181](https://github.com/gookit/gcli/pull/181) |
+| **[Gookit · gcli](https://github.com/gookit/gcli)** | **3 merged PRs.** Fixed completion detection after -- and double application of argument handlers. | [#180](https://github.com/gookit/gcli/pull/180) · [#181](https://github.com/gookit/gcli/pull/181) · [#182](https://github.com/gookit/gcli/pull/182) |
 | **[Carbon](https://github.com/dromara/carbon)** | **1 merged PR.** Handled JSON string escapes across date and timestamp types while preserving numeric-year input. | [#417](https://github.com/dromara/carbon/pull/417) |
 | **[Holidays](https://github.com/vacanza/holidays)** | **1 merged PR.** Accepted Unix timestamp zero as a date-slice bound while retaining missing-bound validation. | [#4376](https://github.com/vacanza/holidays/pull/4376) |
 | **[Tablewriter](https://github.com/olekukonko/tablewriter)** | **1 merged PR.** Kept joined emoji, flags and combining characters intact when wrapping table cells. | [#377](https://github.com/olekukonko/tablewriter/pull/377) |
-| **[Gookit · slog](https://github.com/gookit/slog)** | **2 merged PRs.** Reset pooled record metadata between messages and preserved colliding JSON custom fields. | [#187](https://github.com/gookit/slog/pull/187) · [#188](https://github.com/gookit/slog/pull/188) |
+| **[Gookit · slog](https://github.com/gookit/slog)** | **4 merged PRs.** Reset pooled record metadata between messages and preserved colliding JSON custom fields. | [#187](https://github.com/gookit/slog/pull/187) · [#188](https://github.com/gookit/slog/pull/188) · [#190](https://github.com/gookit/slog/pull/190) · [#192](https://github.com/gookit/slog/pull/192) |
 | **[Gookit · event](https://github.com/gookit/event)** | **1 merged PR.** Removed one-shot wildcard and whitespace-normalized listeners after their first call. | [#102](https://github.com/gookit/event/pull/102) |
 
 </details>
@@ -481,9 +481,9 @@ Preserved explicitly empty workflow lists in runner-group API requests, includin
 
 <!--STATS:START-->
 
-<sub><b>38</b> public repos · <b>82</b> stars · <b>23</b> forks · <b>3,838</b> contributions · <b>281</b> PRs opened (12 mo)</sub><br>
+<sub><b>38</b> public repos · <b>83</b> stars · <b>23</b> forks · <b>4,588</b> contributions · <b>314</b> PRs opened (12 mo)</sub><br>
 <sub>By bytes: Python 29% · JavaScript 27% · TypeScript 14% · Go 10% · Rust 6% · CSS 5%</sub><br>
-<sub><i>Verified against the GitHub API on 06 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
+<sub><i>Verified against the GitHub API on 07 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
 
 <!--STATS:END-->
 
