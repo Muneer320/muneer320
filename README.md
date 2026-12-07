@@ -247,8 +247,8 @@ Much of my upstream work is in **Go**: API clients, syntax highlighting, securit
 
 <table align="center">
 <tr>
-<td align="center" width="50%"><h3>90</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
-<td align="center" width="50%"><h3>33</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
+<td align="center" width="50%"><h3>96</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
+<td align="center" width="50%"><h3>36</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
 </tr>
 </table>
 
@@ -269,6 +269,19 @@ Fixed SDK serialization and request handling, including durations, enum values, 
 </td>
 <td width="50%" valign="top">
 
+### [NVIDIA · SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)
+
+<sub><b>1 merged PR</b></sub>
+
+Kept SARIF and JUnit findings attached to the correct POSIX file when its name contains a literal backslash.
+
+[Merged #968](https://github.com/NVIDIA/SkillEvaluator/pull/968)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### [Chroma · Go lexers](https://github.com/alecthomas/chroma)
 
 <sub><b>14 merged PRs</b></sub>
@@ -278,43 +291,19 @@ Improved lexer correctness across Python, YAML, TOML, CMake, Terraform/HCL, C23 
 [Merged #1537](https://github.com/alecthomas/chroma/pull/1537) · [Merged #1557](https://github.com/alecthomas/chroma/pull/1557) · [Merged #1582](https://github.com/alecthomas/chroma/pull/1582)
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Apache DataFusion](https://github.com/apache/datafusion)
-
-<sub><b>1 merged PR</b></sub>
-
-Fixed Hive partition discovery so filenames containing an equals sign are not mistaken for partition directories.
-
-[Merged #27151](https://github.com/apache/datafusion/pull/27151)
-
-</td>
 <td width="50%" valign="top">
 
 ### [Gookit · Go libraries](https://github.com/gookit/goutil)
 
-<sub><b>31 merged PRs</b></sub>
+<sub><b>34 merged PRs</b></sub>
 
-Contributed across eight libraries: CLI argument handling, configuration, validation, utilities, terminal colors, logging, events and filters.
+Contributed across nine libraries: CLI parsing, INI/config file safety, validation, numeric boundaries, terminal output and structured logging.
 
-[Merged #181](https://github.com/gookit/gcli/pull/181) · [Merged #337](https://github.com/gookit/goutil/pull/337) · [Merged #188](https://github.com/gookit/slog/pull/188)
+[Merged #337](https://github.com/gookit/goutil/pull/337) · [Merged #124](https://github.com/gookit/ini/pull/124) · [Merged #188](https://github.com/gookit/slog/pull/188)
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### [OpenSSF · Scorecard](https://github.com/ossf/scorecard)
-
-<sub><b>1 merged PR</b></sub>
-
-Included experimental checks in the MCP catalog by reading their metadata from the check definitions.
-
-[Merged #5421](https://github.com/ossf/scorecard/pull/5421)
-
-</td>
 <td width="50%" valign="top">
 
 ### [Google · go-github](https://github.com/google/go-github)
@@ -324,6 +313,17 @@ Included experimental checks in the MCP catalog by reading their metadata from t
 Preserved explicitly empty workflow lists in runner-group API requests, including when removing network configurations.
 
 [Merged #4735](https://github.com/google/go-github/pull/4735)
+
+</td>
+<td width="50%" valign="top">
+
+### [Apache DataFusion](https://github.com/apache/datafusion)
+
+<sub><b>1 merged PR</b></sub>
+
+Fixed Hive partition discovery so filenames containing an equals sign are not mistaken for partition directories.
+
+[Merged #27151](https://github.com/apache/datafusion/pull/27151)
 
 </td>
 </tr>
@@ -340,13 +340,13 @@ Preserved explicitly empty workflow lists in runner-group API requests, includin
 | **[Apache DataFusion](https://github.com/apache/datafusion)** | **1 merged PR.** fix: ignore filenames when parsing Hive partitions | [#27151](https://github.com/apache/datafusion/pull/27151) |
 | **[OpenSSF Scorecard](https://github.com/ossf/scorecard)** | **1 merged PR.** Included experimental checks from their definitions in the MCP catalog. | [#5421](https://github.com/ossf/scorecard/pull/5421) |
 | **[virtualenv](https://github.com/pypa/virtualenv)** | **1 merged PR.** Passed the caller&#x27;s environment consistently to subprocesses instead of falling back to the host environment. | [#3542](https://github.com/pypa/virtualenv/pull/3542) |
-| **[WaGram Desk Lite](https://github.com/rayss868/WaGramDeskLite)** | **4 merged PRs.** Fixed Windows tray text and icons, startup account selection and external-link handling. | [#12](https://github.com/rayss868/WaGramDeskLite/pull/12) · [#13](https://github.com/rayss868/WaGramDeskLite/pull/13) · [#14](https://github.com/rayss868/WaGramDeskLite/pull/14) · [#15](https://github.com/rayss868/WaGramDeskLite/pull/15) |
+| **[WaGram Desk Lite](https://github.com/rayss868/WaGramDeskLite)** | **5 merged PRs.** Fixed Windows tray text and icons, startup account selection and external-link handling. | [#12](https://github.com/rayss868/WaGramDeskLite/pull/12) · [#13](https://github.com/rayss868/WaGramDeskLite/pull/13) · [#14](https://github.com/rayss868/WaGramDeskLite/pull/14) · [#15](https://github.com/rayss868/WaGramDeskLite/pull/15) · [#16](https://github.com/rayss868/WaGramDeskLite/pull/16) |
 | **[pytest-httpserver](https://github.com/csernazs/pytest-httpserver)** | **3 merged PRs.** Reduced temporary allocations when counting matching requests, corrected JSON response header types and added the release note. | [#550](https://github.com/csernazs/pytest-httpserver/pull/550) · [#554](https://github.com/csernazs/pytest-httpserver/pull/554) · [#555](https://github.com/csernazs/pytest-httpserver/pull/555) |
 | **[go-pretty](https://github.com/jedib0t/go-pretty)** | **3 merged PRs.** Preserve escape sequences when changing text case; Respect display width when padding with wide runes; Preserve whitespace inside escape sequences when aligning and wrapping text | [#478](https://github.com/jedib0t/go-pretty/pull/478) · [#481](https://github.com/jedib0t/go-pretty/pull/481) · [#485](https://github.com/jedib0t/go-pretty/pull/485) |
 | **[Gookit · filter](https://github.com/gookit/filter)** | **2 merged PRs.** Preserved URL fragments through filter dispatch. | [#97](https://github.com/gookit/filter/pull/97) · [#98](https://github.com/gookit/filter/pull/98) |
-| **[Gookit · config](https://github.com/gookit/config)** | **5 merged PRs.** Preserved configuration files when export encoding fails. | [#239](https://github.com/gookit/config/pull/239) · [#240](https://github.com/gookit/config/pull/240) · [#242](https://github.com/gookit/config/pull/242) · [#243](https://github.com/gookit/config/pull/243) · [#244](https://github.com/gookit/config/pull/244) |
-| **[Gookit · validate](https://github.com/gookit/validate)** | **4 merged PRs.** Accepted JPEG extension aliases and rejected invalid slice and array path indexes. | [#364](https://github.com/gookit/validate/pull/364) · [#368](https://github.com/gookit/validate/pull/368) · [#369](https://github.com/gookit/validate/pull/369) · [#370](https://github.com/gookit/validate/pull/370) |
-| **[Gookit · goutil](https://github.com/gookit/goutil)** | **8 merged PRs.** Closed library-owned files, fixed Windows filename filters and stopped inclusive ranges at MaxInt. | [#330](https://github.com/gookit/goutil/pull/330) · [#331](https://github.com/gookit/goutil/pull/331) · [#333](https://github.com/gookit/goutil/pull/333) · [#337](https://github.com/gookit/goutil/pull/337) · [#338](https://github.com/gookit/goutil/pull/338) · [#340](https://github.com/gookit/goutil/pull/340) · [#344](https://github.com/gookit/goutil/pull/344) · [#345](https://github.com/gookit/goutil/pull/345) |
+| **[Gookit · config](https://github.com/gookit/config)** | **5 merged PRs.** Preserved files on encoding errors, accepted standard duration syntax and kept registered driver names unique. | [#239](https://github.com/gookit/config/pull/239) · [#240](https://github.com/gookit/config/pull/240) · [#242](https://github.com/gookit/config/pull/242) · [#243](https://github.com/gookit/config/pull/243) · [#244](https://github.com/gookit/config/pull/244) |
+| **[Gookit · validate](https://github.com/gookit/validate)** | **4 merged PRs.** Fixed slice/array index validation, JPEG aliases, signed leading-dot floats and whitespace in JSON objects and arrays. | [#364](https://github.com/gookit/validate/pull/364) · [#368](https://github.com/gookit/validate/pull/368) · [#369](https://github.com/gookit/validate/pull/369) · [#370](https://github.com/gookit/validate/pull/370) |
+| **[Gookit · goutil](https://github.com/gookit/goutil)** | **8 merged PRs.** Fixed file ownership, Windows filters, integer/range boundaries, standard durations and HTTP request/response handling. | [#330](https://github.com/gookit/goutil/pull/330) · [#331](https://github.com/gookit/goutil/pull/331) · [#333](https://github.com/gookit/goutil/pull/333) · [#337](https://github.com/gookit/goutil/pull/337) · [#338](https://github.com/gookit/goutil/pull/338) · [#340](https://github.com/gookit/goutil/pull/340) · [#344](https://github.com/gookit/goutil/pull/344) · [#345](https://github.com/gookit/goutil/pull/345) |
 | **[Gookit · color](https://github.com/gookit/color)** | **4 merged PRs.** Preserved nested styles, parsed tags with spaced attributes and retained default colors in conversion helpers. | [#138](https://github.com/gookit/color/pull/138) · [#139](https://github.com/gookit/color/pull/139) · [#140](https://github.com/gookit/color/pull/140) · [#145](https://github.com/gookit/color/pull/145) |
 | **[mimetype](https://github.com/gabriel-vasile/mimetype)** | **1 merged PR.** Detect big-endian binary CPIO archives | [#869](https://github.com/gabriel-vasile/mimetype/pull/869) |
 | **[gocron](https://github.com/go-co-op/gocron)** | **1 merged PR.** fix(job): honor skip policy for nonexistent calendar dates | [#1020](https://github.com/go-co-op/gocron/pull/1020) |
@@ -361,12 +361,15 @@ Preserved explicitly empty workflow lists in runner-group API requests, includin
 | **[Hand-sign Cricket](https://github.com/aavvvacado/Hand-sign-Cricket)** | **1 merged PR.** Added configurable bot difficulty and opponent-pattern learning. | [#8](https://github.com/aavvvacado/Hand-sign-Cricket/pull/8) |
 | **[sort-image](https://github.com/surajkareppagol/sort-image)** | **1 merged PR.** Added sorting algorithms and visualizer improvements. | [#1](https://github.com/surajkareppagol/sort-image/pull/1) |
 | **[Datavorous](https://github.com/datavorous/datavorous)** | **1 merged PR.** Improved tracker usability and readability, with bug fixes. | [#1](https://github.com/datavorous/datavorous/pull/1) |
-| **[Gookit · gcli](https://github.com/gookit/gcli)** | **3 merged PRs.** Fixed completion detection after -- and double application of argument handlers. | [#180](https://github.com/gookit/gcli/pull/180) · [#181](https://github.com/gookit/gcli/pull/181) · [#182](https://github.com/gookit/gcli/pull/182) |
+| **[Gookit · gcli](https://github.com/gookit/gcli)** | **3 merged PRs.** Fixed completion after --, repeated argument handlers and configured flag defaults. | [#180](https://github.com/gookit/gcli/pull/180) · [#181](https://github.com/gookit/gcli/pull/181) · [#182](https://github.com/gookit/gcli/pull/182) |
 | **[Carbon](https://github.com/dromara/carbon)** | **1 merged PR.** Handled JSON string escapes across date and timestamp types while preserving numeric-year input. | [#417](https://github.com/dromara/carbon/pull/417) |
 | **[Holidays](https://github.com/vacanza/holidays)** | **1 merged PR.** Accepted Unix timestamp zero as a date-slice bound while retaining missing-bound validation. | [#4376](https://github.com/vacanza/holidays/pull/4376) |
 | **[Tablewriter](https://github.com/olekukonko/tablewriter)** | **1 merged PR.** Kept joined emoji, flags and combining characters intact when wrapping table cells. | [#377](https://github.com/olekukonko/tablewriter/pull/377) |
-| **[Gookit · slog](https://github.com/gookit/slog)** | **4 merged PRs.** Reset pooled record metadata between messages and preserved colliding JSON custom fields. | [#187](https://github.com/gookit/slog/pull/187) · [#188](https://github.com/gookit/slog/pull/188) · [#190](https://github.com/gookit/slog/pull/190) · [#192](https://github.com/gookit/slog/pull/192) |
+| **[Gookit · slog](https://github.com/gookit/slog)** | **4 merged PRs.** Reset pooled metadata, preserved custom log fields and applied all JSON formatter options. | [#187](https://github.com/gookit/slog/pull/187) · [#188](https://github.com/gookit/slog/pull/188) · [#190](https://github.com/gookit/slog/pull/190) · [#192](https://github.com/gookit/slog/pull/192) |
 | **[Gookit · event](https://github.com/gookit/event)** | **1 merged PR.** Removed one-shot wildcard and whitespace-normalized listeners after their first call. | [#102](https://github.com/gookit/event/pull/102) |
+| **[NVIDIA · SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** | **1 merged PR.** Preserved literal backslashes in POSIX artifact filenames across SARIF and JUnit reports. | [#968](https://github.com/NVIDIA/SkillEvaluator/pull/968) |
+| **[Gookit · ini](https://github.com/gookit/ini)** | **3 merged PRs.** Preserved config files on encoding errors, kept Int64 width on 32-bit systems and allowed writes to nil sections. | [#124](https://github.com/gookit/ini/pull/124) · [#126](https://github.com/gookit/ini/pull/126) · [#129](https://github.com/gookit/ini/pull/129) |
+| **[Cmd2](https://github.com/python-cmd2/cmd2)** | **1 merged PR.** Recovered startup from malformed persistent-history files. | [#1868](https://github.com/python-cmd2/cmd2/pull/1868) |
 
 </details>
 

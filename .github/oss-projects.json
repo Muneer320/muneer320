@@ -44,12 +44,12 @@
     {
       "repository": "google/brotli",
       "label": "Google · Brotli",
-      "summary": "Proposed Windows CLI support for Unicode filenames."
+      "summary": "Windows CLI support for Unicode filenames."
     },
     {
       "repository": "google/pyglove",
       "label": "Google · PyGlove",
-      "summary": "Proposed consistent in-memory sequence identity for string and PathLike paths."
+      "summary": "Consistent in-memory sequence identity for string and PathLike paths."
     },
     {
       "repository": "facebookincubator/submitit",
@@ -119,17 +119,17 @@
     {
       "repository": "gookit/config",
       "label": "Gookit · config",
-      "summary": "Preserved configuration files when export encoding fails."
+      "summary": "Preserved files on encoding errors, accepted standard duration syntax and kept registered driver names unique."
     },
     {
       "repository": "gookit/validate",
       "label": "Gookit · validate",
-      "summary": "Accepted JPEG extension aliases and rejected invalid slice and array path indexes."
+      "summary": "Fixed slice/array index validation, JPEG aliases, signed leading-dot floats and whitespace in JSON objects and arrays."
     },
     {
       "repository": "gookit/goutil",
       "label": "Gookit · goutil",
-      "summary": "Closed library-owned files, fixed Windows filename filters and stopped inclusive ranges at MaxInt."
+      "summary": "Fixed file ownership, Windows filters, integer/range boundaries, standard durations and HTTP request/response handling."
     },
     {
       "repository": "gookit/color",
@@ -229,7 +229,7 @@
     {
       "repository": "gookit/gcli",
       "label": "Gookit · gcli",
-      "summary": "Fixed completion detection after -- and double application of argument handlers."
+      "summary": "Fixed completion after --, repeated argument handlers and configured flag defaults."
     },
     {
       "repository": "dromara/carbon",
@@ -249,12 +249,62 @@
     {
       "repository": "gookit/slog",
       "label": "Gookit · slog",
-      "summary": "Reset pooled record metadata between messages and preserved colliding JSON custom fields."
+      "summary": "Reset pooled metadata, preserved custom log fields and applied all JSON formatter options."
     },
     {
       "repository": "gookit/event",
       "label": "Gookit · event",
       "summary": "Removed one-shot wildcard and whitespace-normalized listeners after their first call."
+    },
+    {
+      "repository": "NVIDIA/SkillEvaluator",
+      "label": "NVIDIA · SkillEvaluator",
+      "summary": "Preserved literal backslashes in POSIX artifact filenames across SARIF and JUnit reports."
+    },
+    {
+      "repository": "gookit/ini",
+      "label": "Gookit · ini",
+      "summary": "Preserved config files on encoding errors, kept Int64 width on 32-bit systems and allowed writes to nil sections."
+    },
+    {
+      "repository": "python-cmd2/cmd2",
+      "label": "Cmd2",
+      "summary": "Recovered startup from malformed persistent-history files."
+    },
+    {
+      "repository": "Colin-b/pytest_httpx",
+      "label": "pytest-httpx",
+      "summary": ""
+    },
+    {
+      "repository": "jhrzic/linkvet",
+      "label": "LinkVet",
+      "summary": ""
+    },
+    {
+      "repository": "makeplane/plane",
+      "label": "Plane",
+      "summary": ""
+    },
+    {
+      "repository": "microsoft/kiota-serialization-json-go",
+      "label": "Microsoft · Kiota JSON for Go",
+      "summary": ""
+    },
+    {
+      "repository": "oscal-compass/compliance-trestle",
+      "label": "OSCAL Compass · Trestle",
+      "summary": ""
+    },
+    {
+      "repository": "PyCQA/flake8-bugbear",
+      "label": "Flake8 Bugbear",
+      "summary": ""
+    },
+    {
+      "repository": "pydantic/pydantic-extra-types",
+      "label": "Pydantic Extra Types",
+      "summary": ""
     }
   ],
   "highlights": [
@@ -272,6 +322,17 @@
       "summary": "Fixed SDK serialization and request handling, including durations, enum values, media types and UTC retry dates."
     },
     {
+      "label": "NVIDIA · SkillEvaluator",
+      "repositories": [
+        "NVIDIA/SkillEvaluator"
+      ],
+      "merged_only": true,
+      "featured_prs": [
+        968
+      ],
+      "summary": "Kept SARIF and JUnit findings attached to the correct POSIX file when its name contains a literal backslash."
+    },
+    {
       "label": "Chroma · Go lexers",
       "repositories": [
         "alecthomas/chroma"
@@ -285,17 +346,6 @@
       "summary": "Improved lexer correctness across Python, YAML, TOML, CMake, Terraform/HCL, C23 and Rust; added NDJSON recognition."
     },
     {
-      "label": "Apache DataFusion",
-      "repositories": [
-        "apache/datafusion"
-      ],
-      "merged_only": true,
-      "featured_prs": [
-        27151
-      ],
-      "summary": "Fixed Hive partition discovery so filenames containing an equals sign are not mistaken for partition directories."
-    },
-    {
       "label": "Gookit · Go libraries",
       "repositories": [
         "gookit/goutil",
@@ -305,26 +355,16 @@
         "gookit/validate",
         "gookit/filter",
         "gookit/slog",
-        "gookit/event"
+        "gookit/event",
+        "gookit/ini"
       ],
       "merged_only": true,
       "featured_prs": [
         337,
         188,
-        181
+        124
       ],
-      "summary": "Contributed across eight libraries: CLI argument handling, configuration, validation, utilities, terminal colors, logging, events and filters."
-    },
-    {
-      "label": "OpenSSF · Scorecard",
-      "repositories": [
-        "ossf/scorecard"
-      ],
-      "merged_only": true,
-      "featured_prs": [
-        5421
-      ],
-      "summary": "Included experimental checks in the MCP catalog by reading their metadata from the check definitions."
+      "summary": "Contributed across nine libraries: CLI parsing, INI/config file safety, validation, numeric boundaries, terminal output and structured logging."
     },
     {
       "label": "Google · go-github",
@@ -336,6 +376,17 @@
         4735
       ],
       "summary": "Preserved explicitly empty workflow lists in runner-group API requests, including when removing network configurations."
+    },
+    {
+      "label": "Apache DataFusion",
+      "repositories": [
+        "apache/datafusion"
+      ],
+      "merged_only": true,
+      "featured_prs": [
+        27151
+      ],
+      "summary": "Fixed Hive partition discovery so filenames containing an equals sign are not mistaken for partition directories."
     }
   ],
   "reports": []
