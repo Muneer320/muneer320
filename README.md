@@ -247,12 +247,12 @@ Much of my upstream work is in **Go**: API clients, syntax highlighting, securit
 
 <table align="center">
 <tr>
-<td align="center" width="50%"><h3>96</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
-<td align="center" width="50%"><h3>36</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
+<td align="center" width="50%"><h3>100</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
+<td align="center" width="50%"><h3>38</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
 </tr>
 </table>
 
-<p align="center"><sub>Selected external projects · All-time contributions · Updated 07 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
+<p align="center"><sub>Selected external projects · All-time contributions · Updated 08 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
 
 <table>
 <tr>
@@ -295,7 +295,7 @@ Improved lexer correctness across Python, YAML, TOML, CMake, Terraform/HCL, C23 
 
 ### [Gookit · Go libraries](https://github.com/gookit/goutil)
 
-<sub><b>34 merged PRs</b></sub>
+<sub><b>36 merged PRs</b></sub>
 
 Contributed across nine libraries: CLI parsing, INI/config file safety, validation, numeric boundaries, terminal output and structured logging.
 
@@ -346,7 +346,7 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 | **[Gookit · filter](https://github.com/gookit/filter)** | **2 merged PRs.** Preserved URL fragments through filter dispatch. | [#97](https://github.com/gookit/filter/pull/97) · [#98](https://github.com/gookit/filter/pull/98) |
 | **[Gookit · config](https://github.com/gookit/config)** | **5 merged PRs.** Preserved files on encoding errors, accepted standard duration syntax and kept registered driver names unique. | [#239](https://github.com/gookit/config/pull/239) · [#240](https://github.com/gookit/config/pull/240) · [#242](https://github.com/gookit/config/pull/242) · [#243](https://github.com/gookit/config/pull/243) · [#244](https://github.com/gookit/config/pull/244) |
 | **[Gookit · validate](https://github.com/gookit/validate)** | **4 merged PRs.** Fixed slice/array index validation, JPEG aliases, signed leading-dot floats and whitespace in JSON objects and arrays. | [#364](https://github.com/gookit/validate/pull/364) · [#368](https://github.com/gookit/validate/pull/368) · [#369](https://github.com/gookit/validate/pull/369) · [#370](https://github.com/gookit/validate/pull/370) |
-| **[Gookit · goutil](https://github.com/gookit/goutil)** | **8 merged PRs.** Fixed file ownership, Windows filters, integer/range boundaries, standard durations and HTTP request/response handling. | [#330](https://github.com/gookit/goutil/pull/330) · [#331](https://github.com/gookit/goutil/pull/331) · [#333](https://github.com/gookit/goutil/pull/333) · [#337](https://github.com/gookit/goutil/pull/337) · [#338](https://github.com/gookit/goutil/pull/338) · [#340](https://github.com/gookit/goutil/pull/340) · [#344](https://github.com/gookit/goutil/pull/344) · [#345](https://github.com/gookit/goutil/pull/345) |
+| **[Gookit · goutil](https://github.com/gookit/goutil)** | **9 merged PRs.** Fixed file ownership, Windows filters, integer/range boundaries, standard durations and HTTP request/response handling. | [#330](https://github.com/gookit/goutil/pull/330) · [#331](https://github.com/gookit/goutil/pull/331) · [#333](https://github.com/gookit/goutil/pull/333) · [#337](https://github.com/gookit/goutil/pull/337) · [#338](https://github.com/gookit/goutil/pull/338) · [#340](https://github.com/gookit/goutil/pull/340) · [#344](https://github.com/gookit/goutil/pull/344) · [#345](https://github.com/gookit/goutil/pull/345) · [#349](https://github.com/gookit/goutil/pull/349) |
 | **[Gookit · color](https://github.com/gookit/color)** | **4 merged PRs.** Preserved nested styles, parsed tags with spaced attributes and retained default colors in conversion helpers. | [#138](https://github.com/gookit/color/pull/138) · [#139](https://github.com/gookit/color/pull/139) · [#140](https://github.com/gookit/color/pull/140) · [#145](https://github.com/gookit/color/pull/145) |
 | **[mimetype](https://github.com/gabriel-vasile/mimetype)** | **1 merged PR.** Detect big-endian binary CPIO archives | [#869](https://github.com/gabriel-vasile/mimetype/pull/869) |
 | **[gocron](https://github.com/go-co-op/gocron)** | **1 merged PR.** fix(job): honor skip policy for nonexistent calendar dates | [#1020](https://github.com/go-co-op/gocron/pull/1020) |
@@ -356,6 +356,7 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 | **[python-semver](https://github.com/python-semver/python-semver)** | **1 merged PR.** Updated contributor testing instructions for supported Python environments. | [#525](https://github.com/python-semver/python-semver/pull/525) |
 | **[pytest-order](https://github.com/pytest-dev/pytest-order)** | **1 merged PR.** Resolve relative class markers for nested classes | [#281](https://github.com/pytest-dev/pytest-order/pull/281) |
 | **[Google · go-github](https://github.com/google/go-github)** | **1 merged PR.** fix: Preserve empty runner-group workflow lists | [#4735](https://github.com/google/go-github/pull/4735) |
+| **[Google · Benchmark](https://github.com/google/benchmark)** | **1 merged PR.** Fix JSON numeric output under non-classic locales | [#2404](https://github.com/google/benchmark/pull/2404) |
 | **[Tinybench](https://github.com/tinylibs/tinybench)** | **1 merged PR.** Handled process polyfills that provide hrtime without the Node.js version field. | [#752](https://github.com/tinylibs/tinybench/pull/752) |
 | **[bibsnbub](https://github.com/Women-Devs-SG/bibsnbub)** | **1 merged PR.** Fixed search-input caret behavior on the first character. | [#18](https://github.com/Women-Devs-SG/bibsnbub/pull/18) |
 | **[Hand-sign Cricket](https://github.com/aavvvacado/Hand-sign-Cricket)** | **1 merged PR.** Added configurable bot difficulty and opponent-pattern learning. | [#8](https://github.com/aavvvacado/Hand-sign-Cricket/pull/8) |
@@ -368,8 +369,9 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 | **[Gookit · slog](https://github.com/gookit/slog)** | **4 merged PRs.** Reset pooled metadata, preserved custom log fields and applied all JSON formatter options. | [#187](https://github.com/gookit/slog/pull/187) · [#188](https://github.com/gookit/slog/pull/188) · [#190](https://github.com/gookit/slog/pull/190) · [#192](https://github.com/gookit/slog/pull/192) |
 | **[Gookit · event](https://github.com/gookit/event)** | **1 merged PR.** Removed one-shot wildcard and whitespace-normalized listeners after their first call. | [#102](https://github.com/gookit/event/pull/102) |
 | **[NVIDIA · SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** | **1 merged PR.** Preserved literal backslashes in POSIX artifact filenames across SARIF and JUnit reports. | [#968](https://github.com/NVIDIA/SkillEvaluator/pull/968) |
-| **[Gookit · ini](https://github.com/gookit/ini)** | **3 merged PRs.** Preserved config files on encoding errors, kept Int64 width on 32-bit systems and allowed writes to nil sections. | [#124](https://github.com/gookit/ini/pull/124) · [#126](https://github.com/gookit/ini/pull/126) · [#129](https://github.com/gookit/ini/pull/129) |
+| **[Gookit · ini](https://github.com/gookit/ini)** | **4 merged PRs.** Preserved config files on encoding errors, kept Int64 width on 32-bit systems and allowed writes to nil sections. | [#124](https://github.com/gookit/ini/pull/124) · [#126](https://github.com/gookit/ini/pull/126) · [#128](https://github.com/gookit/ini/pull/128) · [#129](https://github.com/gookit/ini/pull/129) |
 | **[Cmd2](https://github.com/python-cmd2/cmd2)** | **1 merged PR.** Recovered startup from malformed persistent-history files. | [#1868](https://github.com/python-cmd2/cmd2/pull/1868) |
+| **[Microsoft · Kiota JSON for Go](https://github.com/microsoft/kiota-serialization-json-go)** | **1 merged PR.** fix: preserve precision when reading int64 strings | [#252](https://github.com/microsoft/kiota-serialization-json-go/pull/252) |
 
 </details>
 
@@ -484,9 +486,9 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 
 <!--STATS:START-->
 
-<sub><b>38</b> public repos · <b>83</b> stars · <b>23</b> forks · <b>4,589</b> contributions · <b>314</b> PRs opened (12 mo)</sub><br>
+<sub><b>38</b> public repos · <b>83</b> stars · <b>23</b> forks · <b>4,632</b> contributions · <b>321</b> PRs opened (12 mo)</sub><br>
 <sub>By bytes: Python 29% · JavaScript 27% · TypeScript 14% · Go 10% · Rust 6% · CSS 5%</sub><br>
-<sub><i>Verified against the GitHub API on 07 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
+<sub><i>Verified against the GitHub API on 08 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
 
 <!--STATS:END-->
 
