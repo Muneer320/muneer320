@@ -247,12 +247,12 @@ Much of my upstream work is in **Go**: API clients, syntax highlighting, securit
 
 <table align="center">
 <tr>
-<td align="center" width="50%"><h3>100</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
-<td align="center" width="50%"><h3>38</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
+<td align="center" width="50%"><h3>112</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
+<td align="center" width="50%"><h3>42</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
 </tr>
 </table>
 
-<p align="center"><sub>Selected external projects · All-time contributions · Updated 08 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
+<p align="center"><sub>Selected external projects · All-time contributions · Updated 09 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
 
 <table>
 <tr>
@@ -295,7 +295,7 @@ Improved lexer correctness across Python, YAML, TOML, CMake, Terraform/HCL, C23 
 
 ### [Gookit · Go libraries](https://github.com/gookit/goutil)
 
-<sub><b>36 merged PRs</b></sub>
+<sub><b>41 merged PRs</b></sub>
 
 Contributed across nine libraries: CLI parsing, INI/config file safety, validation, numeric boundaries, terminal output and structured logging.
 
@@ -339,14 +339,16 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 | **[commit-msg](https://github.com/DFanso/commit-msg)** | **6 merged PRs.** LLM provider interface, Groq support, secret scrubbing, interactive commit review, Git-change tests and terminal formatting. | [#34](https://github.com/DFanso/commit-msg/pull/34) · [#45](https://github.com/DFanso/commit-msg/pull/45) · [#67](https://github.com/DFanso/commit-msg/pull/67) · [#74](https://github.com/DFanso/commit-msg/pull/74) · [#78](https://github.com/DFanso/commit-msg/pull/78) · [#99](https://github.com/DFanso/commit-msg/pull/99) |
 | **[Apache DataFusion](https://github.com/apache/datafusion)** | **1 merged PR.** fix: ignore filenames when parsing Hive partitions | [#27151](https://github.com/apache/datafusion/pull/27151) |
 | **[OpenSSF Scorecard](https://github.com/ossf/scorecard)** | **1 merged PR.** Included experimental checks from their definitions in the MCP catalog. | [#5421](https://github.com/ossf/scorecard/pull/5421) |
+| **[Maturin](https://github.com/PyO3/maturin)** | **1 merged PR.** fix: select host Python when cross-compiling | [#3356](https://github.com/PyO3/maturin/pull/3356) |
 | **[virtualenv](https://github.com/pypa/virtualenv)** | **1 merged PR.** Passed the caller&#x27;s environment consistently to subprocesses instead of falling back to the host environment. | [#3542](https://github.com/pypa/virtualenv/pull/3542) |
 | **[WaGram Desk Lite](https://github.com/rayss868/WaGramDeskLite)** | **5 merged PRs.** Fixed Windows tray text and icons, startup account selection and external-link handling. | [#12](https://github.com/rayss868/WaGramDeskLite/pull/12) · [#13](https://github.com/rayss868/WaGramDeskLite/pull/13) · [#14](https://github.com/rayss868/WaGramDeskLite/pull/14) · [#15](https://github.com/rayss868/WaGramDeskLite/pull/15) · [#16](https://github.com/rayss868/WaGramDeskLite/pull/16) |
 | **[pytest-httpserver](https://github.com/csernazs/pytest-httpserver)** | **3 merged PRs.** Reduced temporary allocations when counting matching requests, corrected JSON response header types and added the release note. | [#550](https://github.com/csernazs/pytest-httpserver/pull/550) · [#554](https://github.com/csernazs/pytest-httpserver/pull/554) · [#555](https://github.com/csernazs/pytest-httpserver/pull/555) |
 | **[go-pretty](https://github.com/jedib0t/go-pretty)** | **3 merged PRs.** Preserve escape sequences when changing text case; Respect display width when padding with wide runes; Preserve whitespace inside escape sequences when aligning and wrapping text | [#478](https://github.com/jedib0t/go-pretty/pull/478) · [#481](https://github.com/jedib0t/go-pretty/pull/481) · [#485](https://github.com/jedib0t/go-pretty/pull/485) |
+| **[Tailscale · HuJSON](https://github.com/tailscale/hujson)** | **1 merged PR.** Allow JSON Patch replacement of the document root | [#62](https://github.com/tailscale/hujson/pull/62) |
 | **[Gookit · filter](https://github.com/gookit/filter)** | **2 merged PRs.** Preserved URL fragments through filter dispatch. | [#97](https://github.com/gookit/filter/pull/97) · [#98](https://github.com/gookit/filter/pull/98) |
-| **[Gookit · config](https://github.com/gookit/config)** | **5 merged PRs.** Preserved files on encoding errors, accepted standard duration syntax and kept registered driver names unique. | [#239](https://github.com/gookit/config/pull/239) · [#240](https://github.com/gookit/config/pull/240) · [#242](https://github.com/gookit/config/pull/242) · [#243](https://github.com/gookit/config/pull/243) · [#244](https://github.com/gookit/config/pull/244) |
-| **[Gookit · validate](https://github.com/gookit/validate)** | **4 merged PRs.** Fixed slice/array index validation, JPEG aliases, signed leading-dot floats and whitespace in JSON objects and arrays. | [#364](https://github.com/gookit/validate/pull/364) · [#368](https://github.com/gookit/validate/pull/368) · [#369](https://github.com/gookit/validate/pull/369) · [#370](https://github.com/gookit/validate/pull/370) |
-| **[Gookit · goutil](https://github.com/gookit/goutil)** | **9 merged PRs.** Fixed file ownership, Windows filters, integer/range boundaries, standard durations and HTTP request/response handling. | [#330](https://github.com/gookit/goutil/pull/330) · [#331](https://github.com/gookit/goutil/pull/331) · [#333](https://github.com/gookit/goutil/pull/333) · [#337](https://github.com/gookit/goutil/pull/337) · [#338](https://github.com/gookit/goutil/pull/338) · [#340](https://github.com/gookit/goutil/pull/340) · [#344](https://github.com/gookit/goutil/pull/344) · [#345](https://github.com/gookit/goutil/pull/345) · [#349](https://github.com/gookit/goutil/pull/349) |
+| **[Gookit · config](https://github.com/gookit/config)** | **6 merged PRs.** Preserved files on encoding errors, accepted standard duration syntax and kept registered driver names unique. | [#239](https://github.com/gookit/config/pull/239) · [#240](https://github.com/gookit/config/pull/240) · [#242](https://github.com/gookit/config/pull/242) · [#243](https://github.com/gookit/config/pull/243) · [#244](https://github.com/gookit/config/pull/244) · [#246](https://github.com/gookit/config/pull/246) |
+| **[Gookit · validate](https://github.com/gookit/validate)** | **5 merged PRs.** Fixed slice/array index validation, JPEG aliases, signed leading-dot floats and whitespace in JSON objects and arrays. | [#364](https://github.com/gookit/validate/pull/364) · [#368](https://github.com/gookit/validate/pull/368) · [#369](https://github.com/gookit/validate/pull/369) · [#370](https://github.com/gookit/validate/pull/370) · [#374](https://github.com/gookit/validate/pull/374) |
+| **[Gookit · goutil](https://github.com/gookit/goutil)** | **11 merged PRs.** Fixed file ownership, Windows filters, integer/range boundaries, standard durations and HTTP request/response handling. | [#330](https://github.com/gookit/goutil/pull/330) · [#331](https://github.com/gookit/goutil/pull/331) · [#333](https://github.com/gookit/goutil/pull/333) · [#337](https://github.com/gookit/goutil/pull/337) · [#338](https://github.com/gookit/goutil/pull/338) · [#340](https://github.com/gookit/goutil/pull/340) · [#344](https://github.com/gookit/goutil/pull/344) · [#345](https://github.com/gookit/goutil/pull/345) · [#349](https://github.com/gookit/goutil/pull/349) · [#352](https://github.com/gookit/goutil/pull/352) · [#353](https://github.com/gookit/goutil/pull/353) |
 | **[Gookit · color](https://github.com/gookit/color)** | **4 merged PRs.** Preserved nested styles, parsed tags with spaced attributes and retained default colors in conversion helpers. | [#138](https://github.com/gookit/color/pull/138) · [#139](https://github.com/gookit/color/pull/139) · [#140](https://github.com/gookit/color/pull/140) · [#145](https://github.com/gookit/color/pull/145) |
 | **[mimetype](https://github.com/gabriel-vasile/mimetype)** | **1 merged PR.** Detect big-endian binary CPIO archives | [#869](https://github.com/gabriel-vasile/mimetype/pull/869) |
 | **[gocron](https://github.com/go-co-op/gocron)** | **1 merged PR.** fix(job): honor skip policy for nonexistent calendar dates | [#1020](https://github.com/go-co-op/gocron/pull/1020) |
@@ -355,6 +357,7 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 | **[Chroma](https://github.com/alecthomas/chroma)** | **14 merged PRs.** Lexer and format-detection fixes for Python, YAML, TOML, CMake, Terraform/HCL, GDScript, LLVM, C23 and Rust; NDJSON recognition and fixture recording. | [#1537](https://github.com/alecthomas/chroma/pull/1537) · [#1538](https://github.com/alecthomas/chroma/pull/1538) · [#1539](https://github.com/alecthomas/chroma/pull/1539) · [#1541](https://github.com/alecthomas/chroma/pull/1541) · [#1542](https://github.com/alecthomas/chroma/pull/1542) · [#1544](https://github.com/alecthomas/chroma/pull/1544) · [#1546](https://github.com/alecthomas/chroma/pull/1546) · [#1548](https://github.com/alecthomas/chroma/pull/1548) · [#1550](https://github.com/alecthomas/chroma/pull/1550) · [#1552](https://github.com/alecthomas/chroma/pull/1552) · [#1556](https://github.com/alecthomas/chroma/pull/1556) · [#1557](https://github.com/alecthomas/chroma/pull/1557) · [#1575](https://github.com/alecthomas/chroma/pull/1575) · [#1582](https://github.com/alecthomas/chroma/pull/1582) |
 | **[python-semver](https://github.com/python-semver/python-semver)** | **1 merged PR.** Updated contributor testing instructions for supported Python environments. | [#525](https://github.com/python-semver/python-semver/pull/525) |
 | **[pytest-order](https://github.com/pytest-dev/pytest-order)** | **1 merged PR.** Resolve relative class markers for nested classes | [#281](https://github.com/pytest-dev/pytest-order/pull/281) |
+| **[go-shellwords](https://github.com/mattn/go-shellwords)** | **1 merged PR.** docs: Fix GitHub Actions badge link | [#90](https://github.com/mattn/go-shellwords/pull/90) |
 | **[Google · go-github](https://github.com/google/go-github)** | **1 merged PR.** fix: Preserve empty runner-group workflow lists | [#4735](https://github.com/google/go-github/pull/4735) |
 | **[Google · Benchmark](https://github.com/google/benchmark)** | **1 merged PR.** Fix JSON numeric output under non-classic locales | [#2404](https://github.com/google/benchmark/pull/2404) |
 | **[Tinybench](https://github.com/tinylibs/tinybench)** | **1 merged PR.** Handled process polyfills that provide hrtime without the Node.js version field. | [#752](https://github.com/tinylibs/tinybench/pull/752) |
@@ -366,12 +369,13 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 | **[Carbon](https://github.com/dromara/carbon)** | **1 merged PR.** Handled JSON string escapes across date and timestamp types while preserving numeric-year input. | [#417](https://github.com/dromara/carbon/pull/417) |
 | **[Holidays](https://github.com/vacanza/holidays)** | **1 merged PR.** Accepted Unix timestamp zero as a date-slice bound while retaining missing-bound validation. | [#4376](https://github.com/vacanza/holidays/pull/4376) |
 | **[Tablewriter](https://github.com/olekukonko/tablewriter)** | **1 merged PR.** Kept joined emoji, flags and combining characters intact when wrapping table cells. | [#377](https://github.com/olekukonko/tablewriter/pull/377) |
-| **[Gookit · slog](https://github.com/gookit/slog)** | **4 merged PRs.** Reset pooled metadata, preserved custom log fields and applied all JSON formatter options. | [#187](https://github.com/gookit/slog/pull/187) · [#188](https://github.com/gookit/slog/pull/188) · [#190](https://github.com/gookit/slog/pull/190) · [#192](https://github.com/gookit/slog/pull/192) |
+| **[Gookit · slog](https://github.com/gookit/slog)** | **5 merged PRs.** Reset pooled metadata, preserved custom log fields and applied all JSON formatter options. | [#187](https://github.com/gookit/slog/pull/187) · [#188](https://github.com/gookit/slog/pull/188) · [#190](https://github.com/gookit/slog/pull/190) · [#192](https://github.com/gookit/slog/pull/192) · [#196](https://github.com/gookit/slog/pull/196) |
 | **[Gookit · event](https://github.com/gookit/event)** | **1 merged PR.** Removed one-shot wildcard and whitespace-normalized listeners after their first call. | [#102](https://github.com/gookit/event/pull/102) |
 | **[NVIDIA · SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** | **1 merged PR.** Preserved literal backslashes in POSIX artifact filenames across SARIF and JUnit reports. | [#968](https://github.com/NVIDIA/SkillEvaluator/pull/968) |
 | **[Gookit · ini](https://github.com/gookit/ini)** | **4 merged PRs.** Preserved config files on encoding errors, kept Int64 width on 32-bit systems and allowed writes to nil sections. | [#124](https://github.com/gookit/ini/pull/124) · [#126](https://github.com/gookit/ini/pull/126) · [#128](https://github.com/gookit/ini/pull/128) · [#129](https://github.com/gookit/ini/pull/129) |
-| **[Cmd2](https://github.com/python-cmd2/cmd2)** | **1 merged PR.** Recovered startup from malformed persistent-history files. | [#1868](https://github.com/python-cmd2/cmd2/pull/1868) |
+| **[Cmd2](https://github.com/python-cmd2/cmd2)** | **3 merged PRs.** Recovered startup from malformed persistent-history files. | [#1868](https://github.com/python-cmd2/cmd2/pull/1868) · [#1871](https://github.com/python-cmd2/cmd2/pull/1871) · [#1873](https://github.com/python-cmd2/cmd2/pull/1873) |
 | **[Microsoft · Kiota JSON for Go](https://github.com/microsoft/kiota-serialization-json-go)** | **1 merged PR.** fix: preserve precision when reading int64 strings | [#252](https://github.com/microsoft/kiota-serialization-json-go/pull/252) |
+| **[Flake8 Bugbear](https://github.com/PyCQA/flake8-bugbear)** | **2 merged PRs.** B016: report bytes and ellipsis literals in raise statements; Make the B914 noqa CLI test independent of Windows drive letters | [#663](https://github.com/PyCQA/flake8-bugbear/pull/663) · [#664](https://github.com/PyCQA/flake8-bugbear/pull/664) |
 
 </details>
 
@@ -486,9 +490,9 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 
 <!--STATS:START-->
 
-<sub><b>38</b> public repos · <b>83</b> stars · <b>23</b> forks · <b>4,632</b> contributions · <b>321</b> PRs opened (12 mo)</sub><br>
+<sub><b>39</b> public repos · <b>83</b> stars · <b>23</b> forks · <b>4,816</b> contributions · <b>340</b> PRs opened (12 mo)</sub><br>
 <sub>By bytes: Python 29% · JavaScript 27% · TypeScript 14% · Go 10% · Rust 6% · CSS 5%</sub><br>
-<sub><i>Verified against the GitHub API on 08 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
+<sub><i>Verified against the GitHub API on 09 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
 
 <!--STATS:END-->
 
