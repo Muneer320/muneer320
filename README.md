@@ -247,12 +247,12 @@ Much of my upstream work is in **Go**: API clients, syntax highlighting, securit
 
 <table align="center">
 <tr>
-<td align="center" width="50%"><h3>115</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
-<td align="center" width="50%"><h3>43</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
+<td align="center" width="50%"><h3>116</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
+<td align="center" width="50%"><h3>44</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
 </tr>
 </table>
 
-<p align="center"><sub>Selected external projects · All-time contributions · Updated 11 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
+<p align="center"><sub>Selected external projects · All-time contributions · Updated 12 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
 
 <table>
 <tr>
@@ -359,6 +359,7 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 | **[pytest-order](https://github.com/pytest-dev/pytest-order)** | **1 merged PR.** Resolve relative class markers for nested classes | [#281](https://github.com/pytest-dev/pytest-order/pull/281) |
 | **[go-shellwords](https://github.com/mattn/go-shellwords)** | **1 merged PR.** docs: Fix GitHub Actions badge link | [#90](https://github.com/mattn/go-shellwords/pull/90) |
 | **[Google · go-github](https://github.com/google/go-github)** | **1 merged PR.** fix: Preserve empty runner-group workflow lists | [#4735](https://github.com/google/go-github/pull/4735) |
+| **[PyMdown Extensions](https://github.com/facelessuser/pymdown-extensions)** | **1 merged PR.** Preserve quoted attributes in code and math fences | [#3074](https://github.com/facelessuser/pymdown-extensions/pull/3074) |
 | **[Google · Benchmark](https://github.com/google/benchmark)** | **1 merged PR.** Fix JSON numeric output under non-classic locales | [#2404](https://github.com/google/benchmark/pull/2404) |
 | **[Tinybench](https://github.com/tinylibs/tinybench)** | **1 merged PR.** Handled process polyfills that provide hrtime without the Node.js version field. | [#752](https://github.com/tinylibs/tinybench/pull/752) |
 | **[bibsnbub](https://github.com/Women-Devs-SG/bibsnbub)** | **1 merged PR.** Fixed search-input caret behavior on the first character. | [#18](https://github.com/Women-Devs-SG/bibsnbub/pull/18) |
@@ -491,9 +492,9 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 
 <!--STATS:START-->
 
-<sub><b>39</b> public repos · <b>83</b> stars · <b>26</b> forks · <b>5,039</b> contributions · <b>358</b> PRs opened (12 mo)</sub><br>
+<sub><b>39</b> public repos · <b>83</b> stars · <b>28</b> forks · <b>5,076</b> contributions · <b>360</b> PRs opened (12 mo)</sub><br>
 <sub>By bytes: Python 29% · JavaScript 27% · TypeScript 14% · Go 10% · Rust 6% · CSS 5%</sub><br>
-<sub><i>Verified against the GitHub API on 11 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
+<sub><i>Verified against the GitHub API on 12 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
 
 <!--STATS:END-->
 
