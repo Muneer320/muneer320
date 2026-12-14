@@ -247,12 +247,12 @@ Much of my upstream work is in **Go**: API clients, syntax highlighting, securit
 
 <table align="center">
 <tr>
-<td align="center" width="50%"><h3>116</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
+<td align="center" width="50%"><h3>120</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
 <td align="center" width="50%"><h3>44</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
 </tr>
 </table>
 
-<p align="center"><sub>Selected external projects · All-time contributions · Updated 13 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
+<p align="center"><sub>Selected external projects · All-time contributions · Updated 14 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
 
 <table>
 <tr>
@@ -341,7 +341,7 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 | **[OpenSSF Scorecard](https://github.com/ossf/scorecard)** | **1 merged PR.** Included experimental checks from their definitions in the MCP catalog. | [#5421](https://github.com/ossf/scorecard/pull/5421) |
 | **[Maturin](https://github.com/PyO3/maturin)** | **1 merged PR.** fix: select host Python when cross-compiling | [#3356](https://github.com/PyO3/maturin/pull/3356) |
 | **[virtualenv](https://github.com/pypa/virtualenv)** | **1 merged PR.** Passed the caller&#x27;s environment consistently to subprocesses instead of falling back to the host environment. | [#3542](https://github.com/pypa/virtualenv/pull/3542) |
-| **[WaGram Desk Lite](https://github.com/rayss868/WaGramDeskLite)** | **5 merged PRs.** Fixed Windows tray text and icons, startup account selection and external-link handling. | [#12](https://github.com/rayss868/WaGramDeskLite/pull/12) · [#13](https://github.com/rayss868/WaGramDeskLite/pull/13) · [#14](https://github.com/rayss868/WaGramDeskLite/pull/14) · [#15](https://github.com/rayss868/WaGramDeskLite/pull/15) · [#16](https://github.com/rayss868/WaGramDeskLite/pull/16) |
+| **[WaGram Desk Lite](https://github.com/rayss868/WaGramDeskLite)** | **9 merged PRs.** Fixed Windows tray text and icons, startup account selection and external-link handling. | [#12](https://github.com/rayss868/WaGramDeskLite/pull/12) · [#13](https://github.com/rayss868/WaGramDeskLite/pull/13) · [#14](https://github.com/rayss868/WaGramDeskLite/pull/14) · [#15](https://github.com/rayss868/WaGramDeskLite/pull/15) · [#16](https://github.com/rayss868/WaGramDeskLite/pull/16) · [#17](https://github.com/rayss868/WaGramDeskLite/pull/17) · [#18](https://github.com/rayss868/WaGramDeskLite/pull/18) · [#19](https://github.com/rayss868/WaGramDeskLite/pull/19) · [#20](https://github.com/rayss868/WaGramDeskLite/pull/20) |
 | **[pytest-httpserver](https://github.com/csernazs/pytest-httpserver)** | **3 merged PRs.** Reduced temporary allocations when counting matching requests, corrected JSON response header types and added the release note. | [#550](https://github.com/csernazs/pytest-httpserver/pull/550) · [#554](https://github.com/csernazs/pytest-httpserver/pull/554) · [#555](https://github.com/csernazs/pytest-httpserver/pull/555) |
 | **[go-pretty](https://github.com/jedib0t/go-pretty)** | **3 merged PRs.** Preserve escape sequences when changing text case; Respect display width when padding with wide runes; Preserve whitespace inside escape sequences when aligning and wrapping text | [#478](https://github.com/jedib0t/go-pretty/pull/478) · [#481](https://github.com/jedib0t/go-pretty/pull/481) · [#485](https://github.com/jedib0t/go-pretty/pull/485) |
 | **[Tailscale · HuJSON](https://github.com/tailscale/hujson)** | **1 merged PR.** Allow JSON Patch replacement of the document root | [#62](https://github.com/tailscale/hujson/pull/62) |
@@ -492,9 +492,9 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 
 <!--STATS:START-->
 
-<sub><b>39</b> public repos · <b>83</b> stars · <b>29</b> forks · <b>5,105</b> contributions · <b>360</b> PRs opened (12 mo)</sub><br>
-<sub>By bytes: Python 29% · JavaScript 27% · TypeScript 14% · Go 10% · Rust 6% · CSS 5%</sub><br>
-<sub><i>Verified against the GitHub API on 13 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
+<sub><b>39</b> public repos · <b>84</b> stars · <b>30</b> forks · <b>5,176</b> contributions · <b>370</b> PRs opened (12 mo)</sub><br>
+<sub>By bytes: Python 29% · JavaScript 26% · TypeScript 14% · Go 10% · Rust 6% · CSS 5%</sub><br>
+<sub><i>Verified against the GitHub API on 14 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
 
 <!--STATS:END-->
 
