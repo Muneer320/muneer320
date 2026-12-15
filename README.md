@@ -247,12 +247,12 @@ Much of my upstream work is in **Go**: API clients, syntax highlighting, securit
 
 <table align="center">
 <tr>
-<td align="center" width="50%"><h3>120</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
+<td align="center" width="50%"><h3>122</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
 <td align="center" width="50%"><h3>44</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
 </tr>
 </table>
 
-<p align="center"><sub>Selected external projects · All-time contributions · Updated 14 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
+<p align="center"><sub>Selected external projects · All-time contributions · Updated 16 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
 
 <table>
 <tr>
@@ -376,7 +376,7 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 | **[Gookit · ini](https://github.com/gookit/ini)** | **4 merged PRs.** Preserved config files on encoding errors, kept Int64 width on 32-bit systems and allowed writes to nil sections. | [#124](https://github.com/gookit/ini/pull/124) · [#126](https://github.com/gookit/ini/pull/126) · [#128](https://github.com/gookit/ini/pull/128) · [#129](https://github.com/gookit/ini/pull/129) |
 | **[Cmd2](https://github.com/python-cmd2/cmd2)** | **3 merged PRs.** Recovered startup from malformed persistent-history files. | [#1868](https://github.com/python-cmd2/cmd2/pull/1868) · [#1871](https://github.com/python-cmd2/cmd2/pull/1871) · [#1873](https://github.com/python-cmd2/cmd2/pull/1873) |
 | **[Microsoft · Kiota JSON for Go](https://github.com/microsoft/kiota-serialization-json-go)** | **1 merged PR.** fix: preserve precision when reading int64 strings | [#252](https://github.com/microsoft/kiota-serialization-json-go/pull/252) |
-| **[OSCAL Compass · Trestle](https://github.com/oscal-compass/compliance-trestle)** | **3 merged PRs.** fix: decode percent-encoded local file URI paths; fix: infer remote import format from URL paths; fix: preserve parent directory names during trash recovery | [#2443](https://github.com/oscal-compass/compliance-trestle/pull/2443) · [#2445](https://github.com/oscal-compass/compliance-trestle/pull/2445) · [#2446](https://github.com/oscal-compass/compliance-trestle/pull/2446) |
+| **[OSCAL Compass · Trestle](https://github.com/oscal-compass/compliance-trestle)** | **5 merged PRs.** fix: preserve parent directory names during trash recovery; fix: preserve UUID references across letter casing during regeneration; fix: retain resources referenced by version-5 UUIDs | [#2443](https://github.com/oscal-compass/compliance-trestle/pull/2443) · [#2445](https://github.com/oscal-compass/compliance-trestle/pull/2445) · [#2446](https://github.com/oscal-compass/compliance-trestle/pull/2446) · [#2461](https://github.com/oscal-compass/compliance-trestle/pull/2461) · [#2463](https://github.com/oscal-compass/compliance-trestle/pull/2463) |
 | **[Flake8 Bugbear](https://github.com/PyCQA/flake8-bugbear)** | **2 merged PRs.** B016: report bytes and ellipsis literals in raise statements; Make the B914 noqa CLI test independent of Windows drive letters | [#663](https://github.com/PyCQA/flake8-bugbear/pull/663) · [#664](https://github.com/PyCQA/flake8-bugbear/pull/664) |
 
 </details>
@@ -492,9 +492,9 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 
 <!--STATS:START-->
 
-<sub><b>39</b> public repos · <b>84</b> stars · <b>30</b> forks · <b>5,176</b> contributions · <b>370</b> PRs opened (12 mo)</sub><br>
-<sub>By bytes: Python 29% · JavaScript 26% · TypeScript 14% · Go 10% · Rust 6% · CSS 5%</sub><br>
-<sub><i>Verified against the GitHub API on 14 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
+<sub><b>39</b> public repos · <b>83</b> stars · <b>30</b> forks · <b>5,191</b> contributions · <b>370</b> PRs opened (12 mo)</sub><br>
+<sub>By bytes: Python 29% · JavaScript 26% · TypeScript 14% · Go 10% · Rust 7% · CSS 5%</sub><br>
+<sub><i>Verified against the GitHub API on 15 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
 
 <!--STATS:END-->
 
