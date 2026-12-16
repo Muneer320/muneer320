@@ -492,9 +492,9 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 
 <!--STATS:START-->
 
-<sub><b>39</b> public repos · <b>83</b> stars · <b>30</b> forks · <b>5,191</b> contributions · <b>370</b> PRs opened (12 mo)</sub><br>
-<sub>By bytes: Python 29% · JavaScript 26% · TypeScript 14% · Go 10% · Rust 7% · CSS 5%</sub><br>
-<sub><i>Verified against the GitHub API on 15 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
+<sub><b>39</b> public repos · <b>83</b> stars · <b>30</b> forks · <b>5,202</b> contributions · <b>370</b> PRs opened (12 mo)</sub><br>
+<sub>By bytes: Python 29% · JavaScript 26% · TypeScript 13% · Go 10% · Rust 7% · CSS 5%</sub><br>
+<sub><i>Verified against the GitHub API on 16 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
 
 <!--STATS:END-->
 
