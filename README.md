@@ -247,12 +247,12 @@ Much of my upstream work is in **Go**: API clients, syntax highlighting, securit
 
 <table align="center">
 <tr>
-<td align="center" width="50%"><h3>123</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
-<td align="center" width="50%"><h3>44</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
+<td align="center" width="50%"><h3>124</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Merged OSS PRs</b></sub></td>
+<td align="center" width="50%"><h3>45</h3><img src="https://raw.githubusercontent.com/Muneer320/muneer320/main/assets/divider.png" width="240" height="3" alt=""><br><sub><b>Projects with merged work</b></sub></td>
 </tr>
 </table>
 
-<p align="center"><sub>Selected external projects · All-time contributions · Updated 23 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
+<p align="center"><sub>Selected external projects · All-time contributions · Updated 24 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
 
 <table>
 <tr>
@@ -351,6 +351,7 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 | **[Gookit · goutil](https://github.com/gookit/goutil)** | **11 merged PRs.** Fixed file ownership, Windows filters, integer/range boundaries, standard durations and HTTP request/response handling. | [#330](https://github.com/gookit/goutil/pull/330) · [#331](https://github.com/gookit/goutil/pull/331) · [#333](https://github.com/gookit/goutil/pull/333) · [#337](https://github.com/gookit/goutil/pull/337) · [#338](https://github.com/gookit/goutil/pull/338) · [#340](https://github.com/gookit/goutil/pull/340) · [#344](https://github.com/gookit/goutil/pull/344) · [#345](https://github.com/gookit/goutil/pull/345) · [#349](https://github.com/gookit/goutil/pull/349) · [#352](https://github.com/gookit/goutil/pull/352) · [#353](https://github.com/gookit/goutil/pull/353) |
 | **[Gookit · color](https://github.com/gookit/color)** | **4 merged PRs.** Preserved nested styles, parsed tags with spaced attributes and retained default colors in conversion helpers. | [#138](https://github.com/gookit/color/pull/138) · [#139](https://github.com/gookit/color/pull/139) · [#140](https://github.com/gookit/color/pull/140) · [#145](https://github.com/gookit/color/pull/145) |
 | **[mimetype](https://github.com/gabriel-vasile/mimetype)** | **1 merged PR.** Detect big-endian binary CPIO archives | [#869](https://github.com/gabriel-vasile/mimetype/pull/869) |
+| **[chardet](https://github.com/chardet/chardet)** | **1 merged PR.** Bound bytearray input copies by max\_bytes | [#462](https://github.com/chardet/chardet/pull/462) |
 | **[gocron](https://github.com/go-co-op/gocron)** | **1 merged PR.** fix(job): honor skip policy for nonexistent calendar dates | [#1020](https://github.com/go-co-op/gocron/pull/1020) |
 | **[Kong](https://github.com/alecthomas/kong)** | **1 merged PR.** Avoided repeated string copies when splitting escaped flag values. | [#691](https://github.com/alecthomas/kong/pull/691) |
 | **[Pydash](https://github.com/dgilland/pydash)** | **2 merged PRs.** Preserved finite means and slopes when intermediate large-number conversions overflow. | [#502](https://github.com/dgilland/pydash/pull/502) · [#506](https://github.com/dgilland/pydash/pull/506) |
@@ -492,9 +493,9 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 
 <!--STATS:START-->
 
-<sub><b>39</b> public repos · <b>83</b> stars · <b>34</b> forks · <b>5,269</b> contributions · <b>374</b> PRs opened (12 mo)</sub><br>
+<sub><b>39</b> public repos · <b>83</b> stars · <b>34</b> forks · <b>5,290</b> contributions · <b>375</b> PRs opened (12 mo)</sub><br>
 <sub>By bytes: Python 29% · JavaScript 26% · TypeScript 13% · Go 10% · Rust 7% · CSS 5%</sub><br>
-<sub><i>Verified against the GitHub API on 23 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
+<sub><i>Verified against the GitHub API on 24 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
 
 <!--STATS:END-->
 
