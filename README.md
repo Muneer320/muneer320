@@ -252,7 +252,7 @@ Much of my upstream work is in **Go**: API clients, syntax highlighting, securit
 </tr>
 </table>
 
-<p align="center"><sub>Selected external projects · All-time contributions · Updated 28 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
+<p align="center"><sub>Selected external projects · All-time contributions · Updated 29 Dec 2026 · <a href=".github/workflows/profile-stats.yml">Daily refresh</a> · <a href=".github/oss-projects.json">Selection</a><br>Counts cover merged, authored PRs in reviewed external projects.</sub></p>
 
 <table>
 <tr>
@@ -493,9 +493,9 @@ Fixed Hive partition discovery so filenames containing an equals sign are not mi
 
 <!--STATS:START-->
 
-<sub><b>39</b> public repos · <b>83</b> stars · <b>41</b> forks · <b>5,330</b> contributions · <b>376</b> PRs opened (12 mo)</sub><br>
+<sub><b>39</b> public repos · <b>83</b> stars · <b>43</b> forks · <b>5,335</b> contributions · <b>376</b> PRs opened (12 mo)</sub><br>
 <sub>By bytes: Python 29% · JavaScript 26% · TypeScript 13% · Go 10% · Rust 8% · CSS 5%</sub><br>
-<sub><i>Verified against the GitHub API on 28 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
+<sub><i>Verified against the GitHub API on 29 Dec 2026 by <a href=".github/workflows/profile-stats.yml">this workflow</a>, not a third-party stats service.</i></sub>
 
 <!--STATS:END-->
 
